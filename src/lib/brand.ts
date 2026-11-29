@@ -19,7 +19,7 @@ export const brand = {
   headerName: true,
   domain: "restorationresource365.com",
   canonicalUrl: "https://restorationresource365.com",
-  phone: "+15095281166",
+  phone: "(509) 528-1166",
   phoneRaw: "+15095281166",
   hideMobileHeaderCall: false,
   // A2P/SMS-registration legal entity. When set, the estimate forms render
