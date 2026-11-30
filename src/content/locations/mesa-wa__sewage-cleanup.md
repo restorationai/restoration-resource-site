@@ -2,7 +2,7 @@
 archetype: "service-area-service"
 title: "24/7 Emergency Sewage Cleanup and Sanitization in Mesa, WA | Restoration Resource"
 h1: "24/7 Emergency Sewage Cleanup and Sanitization in Mesa"
-meta_description: "24/7 emergency sewage cleanup and sanitization in Mesa, WA. IICRC-certified, insurance billing accepted. Call +15095281166."
+meta_description: "24/7 emergency sewage cleanup and sanitization in Mesa, WA. Insurance billing accepted. Call +15095281166."
 primary_keyword: "sewage cleanup and sanitization mesa"
 secondary_keywords: ["sewage backup cleanup", "raw sewage removal", "septic overflow cleanup", "sewer line backup", "sanitization services"]
 search_intent: "local_emergency"
@@ -42,4 +42,4 @@ Sewage losses are handled differently than clean water losses on most homeowner'
 
 One thing that catches people off guard in Mesa: a septic backup rarely announces itself the way a burst pipe does. Slow drains, a gurgling toilet, or a damp patch near the drain field days before an actual backup are often the first signs the tank or field is failing, not a sudden flood. If you've noticed any of that in the last week or two along with a backup, tell our crew when we call, it changes how we assess whether this is a one-time clog or a system that needs a septic contractor involved alongside the cleanup.
 
-When sewage is sitting on your floor or soaking into soil near a drain field, the damage and the health risk both grow by the hour. Call Restoration Resource at (509) 528-1166, we're available around the clock to get a certified crew headed toward your Mesa property and start the containment and sanitization process before it spreads further.
+When sewage is sitting on your floor or soaking into soil near a drain field, the damage and the health risk both grow by the hour. Call Restoration Resource at (509) 528-1166, we're available around the clock to get a crew headed toward your Mesa property and start the containment and sanitization process before it spreads further.

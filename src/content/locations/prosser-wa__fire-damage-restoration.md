@@ -2,7 +2,7 @@
 archetype: "service-area-service"
 title: "24/7 Emergency Fire Damage Restoration in Prosser, WA | Restoration Resource"
 h1: "24/7 Emergency Fire Damage Restoration in Prosser"
-meta_description: "24/7 emergency fire damage restoration in Prosser, WA. IICRC-certified, insurance billing accepted. Call +15095281166."
+meta_description: "24/7 emergency fire damage restoration in Prosser, WA. Insurance billing accepted. Call +15095281166."
 primary_keyword: "fire damage restoration prosser"
 secondary_keywords: ["fire cleanup", "fire and smoke restoration", "structural fire damage", "post-fire restoration", "fire damage repair"]
 search_intent: "local_emergency"
@@ -20,7 +20,7 @@ state: "WA"
 service_display: "Fire Damage Restoration"
 rendered: true
 ---
-**Fire damage emergency in Prosser?** Call Restoration Resource now at (509) 528-1166. We answer 24/7, and our Fire & Smoke Restoration Technicians (IICRC FSRT) are equipped for the specific mix of structural fire, smoke infiltration, and ash exposure that shows up on properties scattered across the Yakima Valley's wine country and farmland.
+**Fire damage emergency in Prosser?** Call Restoration Resource now at (509) 528-1166. We answer 24/7, and our crews are equipped for the specific mix of structural fire, smoke infiltration, and ash exposure that shows up on properties scattered across the Yakima Valley's wine country and farmland.
 
 ## Why Prosser Properties See Fire Damage Issues
 

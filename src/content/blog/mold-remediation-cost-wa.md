@@ -66,7 +66,7 @@ Documentation is what makes or breaks these claims. Photos of the original water
 Mold remediation follows a set sequence: inspect and map the moisture source, contain the area, remove affected materials, clean remaining surfaces, dry the space, then verify with clearance testing. Skipping a step is usually why mold comes back.
 
 1. **Inspection and moisture mapping.** A technician identifies the moisture source (not just the mold) using a moisture meter and sometimes a borescope to check inside walls.
-2. **Containment.** Poly sheeting and negative air pressure keep spores from spreading to the rest of the house while work is in progress, following [IICRC AMRT](https://www.iicrc.org) protocols.
+2. **Containment.Poly sheeting and negative air pressure keep spores from spreading to the rest of the house while work is in progress, following IICRC S520 guidance.
 3. **Removal.** Contaminated porous materials, drywall, insulation, carpet padding, get cut out and bagged for disposal. Non-porous surfaces are cleaned instead of removed.
 4. **HEPA cleaning.** Remaining surfaces and the surrounding air get vacuumed and scrubbed with HEPA filtration to pull down airborne spore counts.
 5. **Drying.** Dehumidifiers run until the space hits a dry standard, because mold doesn't come back to a space with no moisture to feed it.
@@ -86,6 +86,6 @@ Mold remediation pricing varies more than most restoration work because so much 
 
 **About Restoration Resource**
 
-Restoration Resource is an IICRC Certified Firm serving Pasco, WA and the greater Tri-Cities area since 2022, holding Washington contractor license RESTORL764CE. The team carries IICRC credentials in water (WRT), structural drying (ASD), mold (AMRT), and fire and smoke (FSRT) restoration, and operates on a 24/7 basis with a 5.0 Google rating across 38 reviews. Written with the Restoration Resource team.
+Restoration Resource has served Pasco, WA and the greater Tri-Cities area since 2022, holding Washington contractor license RESTORL764CE. The team operates on a 24/7 basis with a 5.0 Google rating across 38 reviews. Written with the Restoration Resource team.
 
 **Need help now?** [Call Restoration Resource at +15095281166](tel:+15095281166).

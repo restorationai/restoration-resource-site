@@ -29,7 +29,7 @@ Once the affected area is stabilized, our reconstruction team rebuilds what the 
 
 ## Specialty services
 
-Not every call is a flood or a fire. Mold inspection and remediation address growth that shows up after a slow leak or a humid crawlspace, handled by technicians trained to IICRC mold remediation standards. Odor removal tackles smoke, pet, and biological odors that linger after the visible damage is gone. Emergency board-up and tarping secures a property against weather and intrusion after a break-in, storm, or fire, buying time before permanent repairs begin.
+Not every call is a flood or a fire. Mold inspection and remediation address growth that shows up after a slow leak or a humid crawlspace, handled under the IICRC S520 mold remediation standard. Odor removal tackles smoke, pet, and biological odors that linger after the visible damage is gone. Emergency board-up and tarping secures a property against weather and intrusion after a break-in, storm, or fire, buying time before permanent repairs begin.
 
 ## One call, start to finish
 

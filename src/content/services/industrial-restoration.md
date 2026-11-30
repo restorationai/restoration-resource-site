@@ -2,7 +2,7 @@
 archetype: "service-landing"
 title: "Industrial Restoration in Pasco | Restoration Resource"
 h1: "Industrial Restoration in Pasco"
-meta_description: "24/7 industrial restoration in Pasco and surrounding areas. IICRC-certified, insurance billing accepted. Call +15095281166."
+meta_description: "24/7 industrial restoration in Pasco and surrounding areas. Insurance billing accepted. Call +15095281166."
 primary_keyword: "industrial restoration pasco"
 secondary_keywords: ["industrial water damage", "warehouse restoration", "manufacturing facility restoration", "industrial fire damage", "plant restoration services"]
 search_intent: "local_b2b"

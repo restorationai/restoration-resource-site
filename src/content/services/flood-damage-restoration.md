@@ -2,7 +2,7 @@
 archetype: "service-landing"
 title: "24/7 Emergency Flood Damage Restoration in Pasco | Restoration Resource"
 h1: "24/7 Emergency Flood Damage Restoration in Pasco"
-meta_description: "24/7 emergency flood damage restoration in Pasco and surrounding areas. IICRC-certified, insurance billing accepted. Call +15095281166."
+meta_description: "24/7 emergency flood damage restoration in Pasco and surrounding areas. Insurance billing accepted. Call +15095281166."
 primary_keyword: "flood damage restoration pasco"
 secondary_keywords: ["flood cleanup", "flood restoration", "post-flood restoration", "residential flood damage", "flood damage repair"]
 search_intent: "local_emergency"

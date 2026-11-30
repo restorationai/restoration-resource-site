@@ -63,4 +63,4 @@ A review like Brennen's is a snapshot of one job going the way it's supposed to:
 
 **About Restoration Resource**
 
-This case study was written with Logan Olsen and the Restoration Resource team. Restoration Resource is an IICRC Certified Firm founded in 2022, serving Pasco, Kennewick, Richland, and the surrounding Tri-Cities, WA area (license RESTORL764CE, verifiable at [Washington L&I](https://secure.lni.wa.gov/verify/)). The company offers 24/7 response and handles water damage restoration, fire and smoke damage restoration, mold remediation, sewage cleanup, and storm damage restoration.
+This case study was written with Logan Olsen and the Restoration Resource team. Restoration Resource was founded in 2022, serving Pasco, Kennewick, Richland, and the surrounding Tri-Cities, WA area (license RESTORL764CE, verifiable at [Washington L&I](https://secure.lni.wa.gov/verify/)). The company offers 24/7 response and handles water damage restoration, fire and smoke damage restoration, mold remediation, sewage cleanup, and storm damage restoration.

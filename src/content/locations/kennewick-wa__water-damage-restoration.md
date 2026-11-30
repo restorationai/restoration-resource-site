@@ -2,7 +2,7 @@
 archetype: "service-area-service"
 title: "24/7 Emergency Water Damage Restoration in Kennewick, WA | Restoration Resource"
 h1: "24/7 Emergency Water Damage Restoration in Kennewick"
-meta_description: "24/7 emergency water damage restoration in Kennewick, WA. IICRC-certified, insurance billing accepted. Call +15095281166."
+meta_description: "24/7 emergency water damage restoration in Kennewick, WA. Insurance billing accepted. Call +15095281166."
 primary_keyword: "water damage restoration kennewick"
 secondary_keywords: ["water removal", "water extraction", "water cleanup", "structural drying", "water mitigation"]
 search_intent: "local_emergency"
@@ -38,4 +38,4 @@ Our base in Pasco puts us a short run from Kennewick by way of US-395 or the SR-
 
 One thing that trips up a lot of Kennewick homeowners: because so many houses here are slab-on-grade, there's no crawlspace to check for a slow leak the way you might in a home with a vented foundation. By the time carpet feels damp or laminate starts cupping near an exterior wall, water has often been moving under that slab for days, which is why we always pull moisture readings along the full wall line, not just the spot where the damage is visible.
 
-If a pipe has let go, an appliance has backed up, or last night's freeze finally cracked a line, Restoration Resource is a short drive across the river from your Kennewick address and ready to start extraction and drying the same day you call. Reach us anytime at (509) 528-1166, we're licensed in Washington under #RESTORL764CE and carry IICRC water and structural drying certifications on the crews we send.
+If a pipe has let go, an appliance has backed up, or last night's freeze finally cracked a line, Restoration Resource is a short drive across the river from your Kennewick address and ready to start extraction and drying the same day you call. Reach us anytime at (509) 528-1166, we're licensed in Washington under #RESTORL764CE.

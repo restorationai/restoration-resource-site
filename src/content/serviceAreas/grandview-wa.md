@@ -2,7 +2,7 @@
 archetype: "service-area"
 title: "Restoration Services in Grandview, WA | Restoration Resource"
 h1: "Restoration Services in Grandview"
-meta_description: "Serving Grandview, WA with 24/7 water, fire, mold, and storm damage restoration. IICRC-certified team. Call +15095281166."
+meta_description: "Serving Grandview, WA with 24/7 water, fire, mold, and storm damage restoration. Call +15095281166."
 primary_keyword: "restoration services grandview"
 secondary_keywords: ["grandview restoration company", "damage restoration grandview", "grandview disaster restoration"]
 search_intent: "local_commercial"

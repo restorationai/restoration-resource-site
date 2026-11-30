@@ -2,7 +2,7 @@
 archetype: "service-landing"
 title: "24/7 Emergency Fire Damage Restoration in Pasco | Restoration Resource"
 h1: "24/7 Emergency Fire Damage Restoration in Pasco"
-meta_description: "24/7 emergency fire damage restoration in Pasco and surrounding areas. IICRC-certified, insurance billing accepted. Call +15095281166."
+meta_description: "24/7 emergency fire damage restoration in Pasco and surrounding areas. Licensed team, insurance billing accepted. Call +15095281166."
 primary_keyword: "fire damage restoration pasco"
 secondary_keywords: ["fire cleanup", "fire and smoke restoration", "structural fire damage", "post-fire restoration", "fire damage repair"]
 search_intent: "local_emergency"
@@ -21,7 +21,7 @@ rendered: true
 
 ## What Fire Damage Restoration actually involves
 
-Structural fire damage is really three separate problems layered together: the burn itself, the soot and smoke residue that travels well beyond the fire's origin, and the water used to extinguish it. A kitchen fire that burned for ten minutes can leave smoke damage throughout an entire HVAC system within an hour, because the system keeps circulating air during the event. Our technicians, trained to IICRC FSRT standards for fire and smoke restoration, start by identifying what kind of combustion occurred, because protein soot from a grease fire behaves nothing like synthetic soot from burning plastics or foam furniture, and using the wrong cleaning method on either one can set the residue instead of lifting it. The work typically spans HEPA vacuuming of every affected surface, thermal fogging or ozone/hydroxyl treatment to neutralize odor at the molecular level, and in some cases full contents pack-out so items can be cleaned off-site while structural work proceeds.
+Structural fire damage is really three separate problems layered together: the burn itself, the soot and smoke residue that travels well beyond the fire's origin, and the water used to extinguish it. A kitchen fire that burned for ten minutes can leave smoke damage throughout an entire HVAC system within an hour, because the system keeps circulating air during the event. Our technicians start by identifying what kind of combustion occurred, because protein soot from a grease fire behaves nothing like synthetic soot from burning plastics or foam furniture, and using the wrong cleaning method on either one can set the residue instead of lifting it. The work typically spans HEPA vacuuming of every affected surface, thermal fogging or ozone/hydroxyl treatment to neutralize odor at the molecular level, and in some cases full contents pack-out so items can be cleaned off-site while structural work proceeds.
 
 ## Our process
 

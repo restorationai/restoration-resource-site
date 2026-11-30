@@ -20,7 +20,7 @@ services: ["water-cleanup", "water-damage-restoration"]
 rendered: true
 author: "Logan Olsen"
 ---
-If you just pulled back the crawl space hatch and found standing water, a soaked vapor barrier, or a musty smell coming up through the floor vents, call a water damage restoration company, not a general plumber, unless the leak is still actively running. For a flooded crawl space in Pasco, call Restoration Resource at [(509) 528-1166](tel:+15095281166), which runs 24/7 and holds IICRC certifications for water and structural drying. If a pipe is still spraying or a supply line just failed, shut off the water at the main first, then make the call.
+If you just pulled back the crawl space hatch and found standing water, a soaked vapor barrier, or a musty smell coming up through the floor vents, call a water damage restoration company, not a general plumber, unless the leak is still actively running. For a flooded crawl space in Pasco, call Restoration Resource at [(509) 528-1166](tel:+15095281166), which runs 24/7 and follows the IICRC S500 standard for water and structural drying. If a pipe is still spraying or a supply line just failed, shut off the water at the main first, then make the call.
 
 ## Is a flooded crawl space an emergency, or can it wait?
 

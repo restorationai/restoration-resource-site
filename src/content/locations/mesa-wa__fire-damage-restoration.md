@@ -2,7 +2,7 @@
 archetype: "service-area-service"
 title: "24/7 Emergency Fire Damage Restoration in Mesa, WA | Restoration Resource"
 h1: "24/7 Emergency Fire Damage Restoration in Mesa"
-meta_description: "24/7 emergency fire damage restoration in Mesa, WA. IICRC-certified, insurance billing accepted. Call +15095281166."
+meta_description: "24/7 emergency fire damage restoration in Mesa, WA. Insurance billing accepted. Call +15095281166."
 primary_keyword: "fire damage restoration mesa"
 secondary_keywords: ["fire cleanup", "fire and smoke restoration", "structural fire damage", "post-fire restoration", "fire damage repair"]
 search_intent: "local_emergency"
@@ -42,4 +42,4 @@ Fire losses on agricultural or rural properties are frequently covered under far
 
 Many homes around Mesa draw water from private wells instead of a municipal system. A fire that trips a home's electrical panel can also knock out well pump power, which means there may be no running water on site when we arrive for initial extraction or cleanup, even though the structure itself looks intact. We bring tanked water and check pump status early in the job instead of assuming a hookup will be available, something that's rarely a concern on a city block tied into municipal lines.
 
-If you're dealing with fire or smoke damage anywhere around Mesa, from a house fire on a farmstead to a scorched outbuilding, call Restoration Resource at (509) 528-1166. We're IICRC certified in fire and smoke restoration, we answer around the clock, and we already know the roads, the well water, and the propane systems that make fire cleanup out here different from cleanup in town.
+If you're dealing with fire or smoke damage anywhere around Mesa, from a house fire on a farmstead to a scorched outbuilding, call Restoration Resource at (509) 528-1166. We answer around the clock, and we already know the roads, the well water, and the propane systems that make fire cleanup out here different from cleanup in town.

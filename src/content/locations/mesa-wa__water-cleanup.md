@@ -2,7 +2,7 @@
 archetype: "service-area-service"
 title: "24/7 Emergency Water Cleanup in Mesa, WA | Restoration Resource"
 h1: "24/7 Emergency Water Cleanup in Mesa"
-meta_description: "24/7 emergency water cleanup in Mesa, WA. IICRC-certified, insurance billing accepted. Call +15095281166."
+meta_description: "24/7 emergency water cleanup in Mesa, WA. Insurance billing accepted. Call +15095281166."
 primary_keyword: "emergency water cleanup mesa"
 secondary_keywords: ["water cleanup", "water damage cleanup", "water clean up", "emergency water cleanup", "flood water cleanup", "standing water removal"]
 search_intent: "local_emergency"
@@ -30,7 +30,7 @@ Eastern Washington's high desert climate means Mesa gets long dry stretches punc
 
 ## Our Emergency Water Cleanup Process in Mesa
 
-Once we're on site, the first priority is identifying the water source and shutting it off at the well pump, pressure tank, or main shutoff, whichever applies to the property. From there we extract standing water with truck-mounted or portable extraction units, pull back affected baseboards and flooring where needed to check subfloor moisture, and set containment if the loss is isolated to one area. Drying follows the IICRC S500 standard: we place air movers and dehumidifiers based on moisture readings, not guesswork, and we document those readings throughout the job since that record matters for both drying verification and insurance claims. Our technicians hold IICRC WRT and ASD training, so the drying plan accounts for how differently plaster, old-growth lumber subfloor, and modern drywall each release moisture.
+Once we're on site, the first priority is identifying the water source and shutting it off at the well pump, pressure tank, or main shutoff, whichever applies to the property. From there we extract standing water with truck-mounted or portable extraction units, pull back affected baseboards and flooring where needed to check subfloor moisture, and set containment if the loss is isolated to one area. Drying follows the IICRC S500 standard: we place air movers and dehumidifiers based on moisture readings, not guesswork, and we document those readings throughout the job since that record matters for both drying verification and insurance claims. Our technicians follow the IICRC S500 standard, so the drying plan accounts for how differently plaster, old-growth lumber subfloor, and modern drywall each release moisture.
 
 ## Reaching Mesa from Pasco
 

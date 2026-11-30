@@ -2,7 +2,7 @@
 archetype: "service-area-service"
 title: "24/7 Emergency Fire Damage Restoration in Highland, WA | Restoration Resource"
 h1: "24/7 Emergency Fire Damage Restoration in Highland"
-meta_description: "24/7 emergency fire damage restoration in Highland, WA. IICRC-certified, insurance billing accepted. Call +15095281166."
+meta_description: "24/7 emergency fire damage restoration in Highland, WA. Insurance billing accepted. Call +15095281166."
 primary_keyword: "fire damage restoration highland"
 secondary_keywords: ["fire cleanup", "fire and smoke restoration", "structural fire damage", "post-fire restoration", "fire damage repair"]
 search_intent: "local_emergency"
@@ -20,7 +20,7 @@ state: "WA"
 service_display: "Fire Damage Restoration"
 rendered: true
 ---
-**Fire damage emergency in Highland?** Call Restoration Resource now at (509) 528-1166. We answer 24/7, and our IICRC-trained crews handle everything from smoke odor in a single room to structural fire damage that reaches the framing, working directly with your insurance adjuster so the claim moves as fast as the cleanup does.
+**Fire damage emergency in Highland?** Call Restoration Resource now at (509) 528-1166. We answer 24/7, and our crews handle everything from smoke odor in a single room to structural fire damage that reaches the framing, working directly with your insurance adjuster so the claim moves as fast as the cleanup does.
 
 A house fire never behaves the way homeowners expect. The flames might stay contained to a kitchen or a garage, but soot and smoke travel through HVAC ducts, wall cavities, and attic space long after the fire department leaves. In Highland, where many homes rely on forced-air heating and older duct runs, that migration pattern means a contained fire can still leave acrid residue two rooms away. Add in the dry, high-desert air common across this part of Eastern Washington, and smoke odor tends to bond more aggressively to drywall, insulation, and fabric than it would in a humid climate, which is part of why DIY odor fixes (ozone machines bought online, scrubbing walls with vinegar) rarely solve the problem on their own.
 
@@ -30,7 +30,7 @@ Wildfire smoke infiltration is a real concern for homes in this region during la
 
 ## Our Fire Damage Restoration Process in Highland
 
-Every fire loss starts with a walk-through to separate what's salvageable from what isn't, documented with photos for your claim file. From there we board up and tarp any exposed openings to secure the structure, then move into content pack-out for anything that can be cleaned off-site. Structural cleaning follows IICRC FSRT protocols: soda-blasting or dry-sponge cleaning on char and soot depending on the surface, HEPA vacuuming to pull particulate out of porous materials, and thermal fogging or hydroxyl generators to neutralize odor at the molecular level rather than masking it. Drywall, insulation, and carpet padding that absorbed heavy smoke typically get removed rather than cleaned, since the cost of deep cleaning often exceeds replacement. We coordinate demolition and rebuild scope with your adjuster before any wall comes down.
+Every fire loss starts with a walk-through to separate what's salvageable from what isn't, documented with photos for your claim file. From there we board up and tarp any exposed openings to secure the structure, then move into content pack-out for anything that can be cleaned off-site. Structural cleaning follows industry standards: soda-blasting or dry-sponge cleaning on char and soot depending on the surface, HEPA vacuuming to pull particulate out of porous materials, and thermal fogging or hydroxyl generators to neutralize odor at the molecular level rather than masking it. Drywall, insulation, and carpet padding that absorbed heavy smoke typically get removed rather than cleaned, since the cost of deep cleaning often exceeds replacement. We coordinate demolition and rebuild scope with your adjuster before any wall comes down.
 
 ## Highland Insurance Coordination
 

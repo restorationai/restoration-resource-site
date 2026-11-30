@@ -2,7 +2,7 @@
 archetype: "service-area-service"
 title: "24/7 Emergency Storm Damage Restoration in Plymouth, WA | Restoration Resource"
 h1: "24/7 Emergency Storm Damage Restoration in Plymouth"
-meta_description: "24/7 emergency storm damage restoration in Plymouth, WA. IICRC-certified, insurance billing accepted. Call +15095281166."
+meta_description: "24/7 emergency storm damage restoration in Plymouth, WA. Insurance billing accepted. Call +15095281166."
 primary_keyword: "storm damage restoration plymouth"
 secondary_keywords: ["hurricane damage cleanup", "tornado damage cleanup", "tree damage cleanup", "storm cleanup services", "severe weather damage repair"]
 search_intent: "local_emergency"

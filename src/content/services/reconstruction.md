@@ -2,7 +2,7 @@
 archetype: "service-landing"
 title: "Reconstruction Services in Pasco | Restoration Resource"
 h1: "Reconstruction Services in Pasco"
-meta_description: "24/7 reconstruction services in Pasco and surrounding areas. IICRC-certified, insurance billing accepted. Call +15095281166."
+meta_description: "24/7 reconstruction services in Pasco and surrounding areas. Insurance billing accepted. Call +15095281166."
 primary_keyword: "reconstruction services pasco"
 secondary_keywords: ["post-damage reconstruction", "rebuild services", "structural reconstruction", "post-disaster rebuilding", "fire damage reconstruction"]
 search_intent: "local_commercial"

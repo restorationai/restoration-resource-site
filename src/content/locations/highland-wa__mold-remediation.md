@@ -2,7 +2,7 @@
 archetype: "service-area-service"
 title: "Mold Remediation in Highland, WA | Restoration Resource"
 h1: "Mold Remediation in Highland"
-meta_description: "24/7 mold remediation in Highland, WA. IICRC-certified, insurance billing accepted. Call +15095281166."
+meta_description: "24/7 mold remediation in Highland, WA. Insurance billing accepted. Call +15095281166."
 primary_keyword: "mold remediation highland"
 secondary_keywords: ["mold removal", "black mold remediation", "mold abatement", "mold containment", "mold cleanup"]
 search_intent: "local_health"
@@ -36,7 +36,7 @@ Our crews run out of Pasco, which keeps drive times short for most calls into Hi
 
 ## Equipment & Methods We Use for Mold
 
-Containment barriers, HEPA air scrubbers, and negative air machines are standard on every job regardless of size, because cross-contamination is the most common way a small mold problem becomes a whole-house problem. For crawlspace jobs, which are common in this region's older farmhouse-style construction, we often pair remediation with a vapor barrier repair or replacement, since treating the mold without addressing the ground moisture underneath it just resets the clock. Our technicians hold IICRC AMRT mold remediation certification, and drying is tracked against the IICRC S500 standard rather than a visual check, so the structure's moisture content, not just its appearance, determines when a job is finished.
+Containment barriers, HEPA air scrubbers, and negative air machines are standard on every job regardless of size, because cross-contamination is the most common way a small mold problem becomes a whole-house problem. For crawlspace jobs, which are common in this region's older farmhouse-style construction, we often pair remediation with a vapor barrier repair or replacement, since treating the mold without addressing the ground moisture underneath it just resets the clock. Drying is tracked against the IICRC S500 standard rather than a visual check, so the structure's moisture content, not just its appearance, determines when a job is finished.
 
 ## Local note
 

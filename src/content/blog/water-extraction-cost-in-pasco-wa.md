@@ -82,6 +82,6 @@ Getting an accurate number for your specific situation means getting eyes on the
 
 **About Restoration Resource**
 
-Restoration Resource is an IICRC Certified Firm serving Pasco, WA and the greater Tri-Cities area since 2022, licensed under WA license RESTORL764CE. The team holds IICRC WRT, ASD, AMRT, and FSRT certifications and handles water cleanup, water damage restoration, fire and smoke damage restoration, mold remediation, sewage cleanup, and storm damage restoration across Pasco, Kennewick, Richland, and surrounding communities, available 24/7.
+Restoration Resource is a licensed restoration company serving Pasco, WA and the greater Tri-Cities area since 2022, licensed under WA license RESTORL764CE. The team handles water cleanup, water damage restoration, fire and smoke damage restoration, mold remediation, sewage cleanup, and storm damage restoration across Pasco, Kennewick, Richland, and surrounding communities, available 24/7.
 
 **Need help now?** [Call Restoration Resource at +15095281166](tel:+15095281166).

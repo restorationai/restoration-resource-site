@@ -2,7 +2,7 @@
 archetype: "service-area-service"
 title: "24/7 Emergency Water Damage Restoration in Plymouth, WA | Restoration Resource"
 h1: "24/7 Emergency Water Damage Restoration in Plymouth"
-meta_description: "24/7 emergency water damage restoration in Plymouth, WA. IICRC-certified, insurance billing accepted. Call +15095281166."
+meta_description: "24/7 emergency water damage restoration in Plymouth, WA. Insurance billing accepted. Call +15095281166."
 primary_keyword: "water damage restoration plymouth"
 secondary_keywords: ["water removal", "water extraction", "water cleanup", "structural drying", "water mitigation"]
 search_intent: "local_emergency"
@@ -42,4 +42,4 @@ Most of the water losses we see in this part of Franklin County trace back to su
 
 Because so many Plymouth properties draw on private wells and irrigation systems rather than municipal water, a leak can run for days on an unused outbuilding or a seasonal property before anyone catches it, which means the drying job often involves more saturated wood and a longer monitoring period than a typical in-town residential call. We factor that into our drying timeline rather than pulling equipment early just because the surface reads dry.
 
-If you're dealing with a burst line, an overflowing fixture, or water pooling somewhere it shouldn't be on your Plymouth property, don't wait for it to look worse. Restoration Resource is licensed in Washington (#RESTORL764CE), IICRC certified for water damage and structural drying, and available 24/7 to start extraction and drying before the damage spreads further into your home or outbuildings.
+If you're dealing with a burst line, an overflowing fixture, or water pooling somewhere it shouldn't be on your Plymouth property, don't wait for it to look worse. Restoration Resource is licensed in Washington (#RESTORL764CE) and available 24/7 to start extraction and drying before the damage spreads further into your home or outbuildings.

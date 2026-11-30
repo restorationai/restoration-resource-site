@@ -2,7 +2,7 @@
 archetype: "service-area-service"
 title: "24/7 Emergency Fire Damage Restoration in Connell, WA | Restoration Resource"
 h1: "24/7 Emergency Fire Damage Restoration in Connell"
-meta_description: "24/7 emergency fire damage restoration in Connell, WA. IICRC-certified, insurance billing accepted. Call +15095281166."
+meta_description: "24/7 emergency fire damage restoration in Connell, WA. Insurance billing accepted. Call +15095281166."
 primary_keyword: "fire damage restoration connell"
 secondary_keywords: ["fire cleanup", "fire and smoke restoration", "structural fire damage", "post-fire restoration", "fire damage repair"]
 search_intent: "local_emergency"
@@ -28,7 +28,7 @@ Connell sits in the Columbia Basin, where hot, dry summers and steady wind are p
 
 ## Our Fire Damage Restoration Process in Connell
 
-We start with a walkthrough to separate what's structurally sound from what isn't, since smoke and heat can compromise framing and drywall in ways that aren't obvious at first glance. Soot is removed from hard surfaces, HVAC systems are inspected because ductwork spreads smoke particles through the whole house even from a small contained fire, and porous materials like insulation or carpet padding that absorbed smoke are typically removed rather than treated. Our fire and smoke work follows IICRC FSRT guidelines, which means the deodorizing step isn't just masking the smell with an air freshener. Depending on how deep the smoke traveled into wall cavities, we may use thermal fogging or hydroxyl treatment to break down odor at the molecular level instead of covering it up.
+We start with a walkthrough to separate what's structurally sound from what isn't, since smoke and heat can compromise framing and drywall in ways that aren't obvious at first glance. Soot is removed from hard surfaces, HVAC systems are inspected because ductwork spreads smoke particles through the whole house even from a small contained fire, and porous materials like insulation or carpet padding that absorbed smoke are typically removed rather than treated. Our fire and smoke work follows industry standards, which means the deodorizing step isn't just masking the smell with an air freshener. Depending on how deep the smoke traveled into wall cavities, we may use thermal fogging or hydroxyl treatment to break down odor at the molecular level instead of covering it up.
 
 ## Reaching Connell from Pasco
 

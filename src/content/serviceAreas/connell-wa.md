@@ -2,7 +2,7 @@
 archetype: "service-area"
 title: "Restoration Services in Connell, WA | Restoration Resource"
 h1: "Restoration Services in Connell"
-meta_description: "Serving Connell, WA with 24/7 water, fire, mold, and storm damage restoration. IICRC-certified team. Call +15095281166."
+meta_description: "Serving Connell, WA with 24/7 water, fire, mold, and storm damage restoration. Call +15095281166."
 primary_keyword: "restoration services connell"
 secondary_keywords: ["connell restoration company", "damage restoration connell", "connell disaster restoration"]
 search_intent: "local_commercial"

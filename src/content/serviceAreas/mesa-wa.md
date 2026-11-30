@@ -2,7 +2,7 @@
 archetype: "service-area"
 title: "Restoration Services in Mesa, WA | Restoration Resource"
 h1: "Restoration Services in Mesa"
-meta_description: "Serving Mesa, WA with 24/7 water, fire, mold, and storm damage restoration. IICRC-certified team. Call +15095281166."
+meta_description: "Serving Mesa, WA with 24/7 water, fire, mold, and storm damage restoration. Call +15095281166."
 primary_keyword: "restoration services mesa"
 secondary_keywords: ["mesa restoration company", "damage restoration mesa", "mesa disaster restoration"]
 search_intent: "local_commercial"

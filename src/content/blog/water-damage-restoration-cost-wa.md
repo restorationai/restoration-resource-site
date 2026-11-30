@@ -66,7 +66,7 @@ Most homeowners policies cover water damage restoration when the cause is sudden
 
 The distinction matters a lot. A pipe that bursts overnight is almost always covered. A slow drip behind a wall that's been seeping for months, discovered only when the drywall finally bubbles, is often denied as a maintenance issue. This is why documentation from the first visit matters: moisture readings, photos, and a written timeline of when the damage was discovered help support a claim either way.
 
-Our [earlier guide on homeowners insurance and water damage](/blog/does-homeowners-insurance-cover-water-damage/) breaks down coverage patterns in more detail. A licensed, IICRC-certified restoration company should document moisture levels and affected materials as part of the mitigation process, which is the paperwork most adjusters ask for before approving a claim.
+Our [earlier guide on homeowners insurance and water damage](/blog/does-homeowners-insurance-cover-water-damage/) breaks down coverage patterns in more detail. A licensed restoration company should document moisture levels and affected materials as part of the mitigation process, per the IICRC S500 standard, which is the paperwork most adjusters ask for before approving a claim.
 
 ## What Happens During Water Damage Restoration?
 
@@ -87,4 +87,4 @@ Getting a written scope before work begins protects you from surprise costs. [Ca
 
 **About Restoration Resource**
 
-Founded in 2022 and based in Pasco, Washington, the company is an IICRC Certified Firm holding WRT (water), ASD (structural drying), AMRT (mold), and FSRT (fire and smoke) credentials, and is licensed (WA contractor license RESTORL764CE) and insured. The team serves Pasco, Kennewick, Richland, West Richland, and surrounding Tri-Cities communities with water damage restoration, mold remediation, fire damage restoration, storm damage restoration, and sewage cleanup, operating a 24/7 emergency line.
+Founded in 2022 and based in Pasco, Washington, the company is licensed (WA contractor license RESTORL764CE) and insured. The team serves Pasco, Kennewick, Richland, West Richland, and surrounding Tri-Cities communities with water damage restoration, mold remediation, fire damage restoration, storm damage restoration, and sewage cleanup, operating a 24/7 emergency line.

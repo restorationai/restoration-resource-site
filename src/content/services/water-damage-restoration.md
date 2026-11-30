@@ -2,7 +2,7 @@
 archetype: "service-landing"
 title: "24/7 Emergency Water Damage Restoration in Pasco | Restoration Resource"
 h1: "24/7 Emergency Water Damage Restoration in Pasco"
-meta_description: "24/7 emergency water damage restoration in Pasco and surrounding areas. IICRC-certified, insurance billing accepted. Call +15095281166."
+meta_description: "24/7 emergency water damage restoration in Pasco and surrounding areas. Insurance billing accepted. Call +15095281166."
 primary_keyword: "water damage restoration pasco"
 secondary_keywords: ["water removal", "water extraction", "water cleanup", "structural drying", "water mitigation"]
 search_intent: "local_emergency"

@@ -2,7 +2,7 @@
 archetype: "service-area"
 title: "Restoration Services in Basin City, WA | Restoration Resource"
 h1: "Restoration Services in Basin City"
-meta_description: "Serving Basin City, WA with 24/7 water, fire, mold, and storm damage restoration. IICRC-certified team. Call +15095281166."
+meta_description: "Serving Basin City, WA with 24/7 water, fire, mold, and storm damage restoration. Call +15095281166."
 primary_keyword: "restoration services basin city"
 secondary_keywords: ["basin city restoration company", "damage restoration basin city", "basin city disaster restoration"]
 search_intent: "local_commercial"

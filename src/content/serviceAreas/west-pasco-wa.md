@@ -2,7 +2,7 @@
 archetype: "service-area"
 title: "Restoration Services in West Pasco, WA | Restoration Resource"
 h1: "Restoration Services in West Pasco"
-meta_description: "Serving West Pasco, WA with 24/7 water, fire, mold, and storm damage restoration. IICRC-certified team. Call +15095281166."
+meta_description: "Serving West Pasco, WA with 24/7 water, fire, mold, and storm damage restoration. Call +15095281166."
 primary_keyword: "restoration services west pasco"
 secondary_keywords: ["west pasco restoration company", "damage restoration west pasco", "west pasco disaster restoration"]
 search_intent: "local_commercial"

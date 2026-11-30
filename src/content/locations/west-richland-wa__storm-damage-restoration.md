@@ -2,7 +2,7 @@
 archetype: "service-area-service"
 title: "24/7 Emergency Storm Damage Restoration in West Richland, WA | Restoration Resource"
 h1: "24/7 Emergency Storm Damage Restoration in West Richland"
-meta_description: "24/7 emergency storm damage restoration in West Richland, WA. IICRC-certified, insurance billing accepted. Call +15095281166."
+meta_description: "24/7 emergency storm damage restoration in West Richland, WA. Insurance billing accepted. Call +15095281166."
 primary_keyword: "storm damage restoration west richland"
 secondary_keywords: ["hurricane damage cleanup", "tornado damage cleanup", "tree damage cleanup", "storm cleanup services", "severe weather damage repair"]
 search_intent: "local_emergency"
@@ -36,7 +36,7 @@ We're based a short drive away in Pasco, and storm response here usually means c
 
 ## Insurance Coordination After a Storm
 
-Most carriers want the same thing after a wind or hail claim: proof of the damage, proof of when it happened, and proof that reasonable steps were taken to prevent it from getting worse. Our documentation is built around that standard, and as an IICRC Certified Firm we follow IICRC S500 drying protocols so the moisture readings and drying logs we hand over hold up under adjuster review. If a tree limb took out a section of fence or roof decking, we'll flag what falls under storm damage cleanup versus what needs a roofer or general contractor, so you're not stuck guessing which trade handles which repair.
+Most carriers want the same thing after a wind or hail claim: proof of the damage, proof of when it happened, and proof that reasonable steps were taken to prevent it from getting worse. Our documentation is built around that standard, and we follow IICRC S500 drying protocols so the moisture readings and drying logs we hand over hold up under adjuster review. If a tree limb took out a section of fence or roof decking, we'll flag what falls under storm damage cleanup versus what needs a roofer or general contractor, so you're not stuck guessing which trade handles which repair.
 
 ## Local note
 

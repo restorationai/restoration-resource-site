@@ -2,7 +2,7 @@
 archetype: "service-area-service"
 title: "Mold Remediation in Mesa, WA | Restoration Resource"
 h1: "Mold Remediation in Mesa"
-meta_description: "24/7 mold remediation in Mesa, WA. IICRC-certified, insurance billing accepted. Call +15095281166."
+meta_description: "24/7 mold remediation in Mesa, WA. Insurance billing accepted. Call +15095281166."
 primary_keyword: "mold remediation mesa"
 secondary_keywords: ["mold removal", "black mold remediation", "mold abatement", "mold containment", "mold cleanup"]
 search_intent: "local_health"
@@ -28,7 +28,7 @@ Franklin County's agricultural economy means a lot of Mesa properties sit close 
 
 ## Our Mold Remediation Process in Mesa
 
-We start every job with a moisture map, using meters to find where water is actually traveling through the structure rather than just where the smell is strongest. From there we build physical containment around the affected area, set negative air pressure with HEPA filtration so spores don't migrate into clean rooms, and remove porous materials that can't be salvaged, drywall, insulation, and affected subfloor sections among them. Our technicians hold IICRC AMRT training, and remediation is carried out following IICRC S520 guidance for containment and clearance. Once materials are removed and surfaces treated, we run drying equipment and verify conditions are back within normal range before closing out containment.
+We start every job with a moisture map, using meters to find where water is actually traveling through the structure rather than just where the smell is strongest. From there we build physical containment around the affected area, set negative air pressure with HEPA filtration so spores don't migrate into clean rooms, and remove porous materials that can't be salvaged, drywall, insulation, and affected subfloor sections among them. Remediation is carried out following IICRC S520 guidance for containment and clearance. Once materials are removed and surfaces treated, we run drying equipment and verify conditions are back within normal range before closing out containment.
 
 ## Reaching Mesa from Pasco
 
@@ -42,4 +42,4 @@ Mold claims get scrutinized more closely than most restoration work, and carrier
 
 One thing we watch for specifically in Mesa: homes still running evaporative coolers often have ductwork or bonnet connections that leak condensation into the attic space above, even though the surrounding climate is bone dry. It's easy to assume an arid region doesn't need attic moisture checks, but we've found active colonization at roof decking directly below cooler ductwork in houses where the rest of the structure tested fine. We check that connection point as a matter of course on any Mesa mold call involving an older cooling system.
 
-If you're dealing with a musty smell, visible staining, or a known moisture source in a Mesa home or outbuilding, call Restoration Resource at (509) 528-1166. We're an IICRC Certified Firm available around the clock, and we can walk you through containment, testing coordination, and insurance documentation before a small moisture problem turns into a larger remediation job.
+If you're dealing with a musty smell, visible staining, or a known moisture source in a Mesa home or outbuilding, call Restoration Resource at (509) 528-1166. We're available around the clock, and we can walk you through containment, testing coordination, and insurance documentation before a small moisture problem turns into a larger remediation job.

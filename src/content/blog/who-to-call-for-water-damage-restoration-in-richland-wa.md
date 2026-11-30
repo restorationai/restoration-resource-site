@@ -20,7 +20,7 @@ services: ["water-damage-restoration", "water-cleanup"]
 rendered: true
 author: "Logan Olsen"
 ---
-For water damage restoration in Richland, WA, call Restoration Resource at (509) 528-1166. The company is an IICRC Certified Firm that takes calls 24/7, holds a 5.0 Google rating from 41 reviews, and carries a Washington contractor license (RESTORL764CE) you can verify through the state's L&I lookup tool. If water is actively spreading through a home near Columbia Point, Meadow Springs, or downtown Richland, that's the number to dial before you do anything else.
+For water damage restoration in Richland, WA, call Restoration Resource at (509) 528-1166. The company takes calls 24/7, holds a 5.0 Google rating from 41 reviews, and carries a Washington contractor license (RESTORL764CE) you can verify through the state's L&I lookup tool. If water is actively spreading through a home near Columbia Point, Meadow Springs, or downtown Richland, that's the number to dial before you do anything else.
 
 ## When Should You Call a Restoration Company Instead of a Plumber?
 
@@ -64,6 +64,6 @@ If you're dealing with active water damage in Richland right now, the fastest pa
 
 **About Restoration Resource**
 
-Founded in 2022 and based in Pasco, Restoration Resource is an IICRC Certified Firm licensed in Washington (RESTORL764CE) and carries WRT, ASD, AMRT, and FSRT individual certifications across its crews. It handles water damage restoration, water cleanup, fire and smoke damage restoration, mold remediation, sewage cleanup, and storm damage restoration across Richland, Pasco, Kennewick, and the surrounding Tri-Cities area, with 24/7 phone availability and a 5.0 Google rating from 41 reviews.
+Founded in 2022 and based in Pasco, Restoration Resource is licensed in Washington (RESTORL764CE). It handles water damage restoration, water cleanup, fire and smoke damage restoration, mold remediation, sewage cleanup, and storm damage restoration across Richland, Pasco, Kennewick, and the surrounding Tri-Cities area, with 24/7 phone availability and a 5.0 Google rating from 41 reviews.
 
 **Need help now?** [Call Restoration Resource at +15095281166](tel:+15095281166).

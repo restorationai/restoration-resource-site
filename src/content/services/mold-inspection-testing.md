@@ -2,7 +2,7 @@
 archetype: "service-landing"
 title: "Mold Inspection and Testing in Pasco | Restoration Resource"
 h1: "Mold Inspection and Testing in Pasco"
-meta_description: "24/7 mold inspection and testing in Pasco and surrounding areas. IICRC-certified, insurance billing accepted. Call +15095281166."
+meta_description: "24/7 mold inspection and testing in Pasco and surrounding areas. Insurance billing accepted. Call +15095281166."
 primary_keyword: "mold inspection and testing pasco"
 secondary_keywords: ["mold inspection", "mold testing", "indoor air quality testing", "mold spore testing", "mold assessment"]
 search_intent: "local_health"
@@ -33,7 +33,7 @@ Mold inspection and testing is a diagnostic service, not a cleanup service. A te
 
 ## What separates a good mold inspection from a bad one
 
-The most common shortcut is skipping moisture mapping and sampling only where mold is already visible. That misses hidden growth behind baseboards, under cabinets, or inside wall cavities fed by a slow plumbing leak, which means a homeowner pays for a "clean" report that isn't actually clean. Another frequent mistake is sampling without an outdoor baseline comparison, which makes indoor spore counts meaningless since some level of mold spores is normal in any air sample. Adjusters and real estate inspectors also look for proper chain-of-custody on lab samples and a report that identifies the moisture source, not just the mold itself, because remediation without fixing the source is a guaranteed repeat problem. A technician holding IICRC AMRT training is trained to connect those dots rather than report mold as an isolated finding.
+The most common shortcut is skipping moisture mapping and sampling only where mold is already visible. That misses hidden growth behind baseboards, under cabinets, or inside wall cavities fed by a slow plumbing leak, which means a homeowner pays for a "clean" report that isn't actually clean. Another frequent mistake is sampling without an outdoor baseline comparison, which makes indoor spore counts meaningless since some level of mold spores is normal in any air sample. Adjusters and real estate inspectors also look for proper chain-of-custody on lab samples and a report that identifies the moisture source, not just the mold itself, because remediation without fixing the source is a guaranteed repeat problem. A technician is trained to connect those dots rather than report mold as an isolated finding.
 
 ## What does mold inspection and testing cost?
 

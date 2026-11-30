@@ -2,7 +2,7 @@
 archetype: "service-area-service"
 title: "24/7 Emergency Fire Damage Restoration in Basin City, WA | Restoration Resource"
 h1: "24/7 Emergency Fire Damage Restoration in Basin City"
-meta_description: "24/7 emergency fire damage restoration in Basin City, WA. IICRC-certified, insurance billing accepted. Call +15095281166."
+meta_description: "24/7 emergency fire damage restoration in Basin City, WA. Insurance billing accepted. Call +15095281166."
 primary_keyword: "fire damage restoration basin city"
 secondary_keywords: ["fire cleanup", "fire and smoke restoration", "structural fire damage", "post-fire restoration", "fire damage repair"]
 search_intent: "local_emergency"
@@ -42,4 +42,4 @@ A lot of properties out here carry farm or rural homeowner policies that cover t
 
 Many Basin City properties rely on private wells rather than municipal water, which matters after a fire because suppression water and runoff can pool near a wellhead or septic field if drainage grading wasn't part of the original build. We check for that during the initial assessment so we're not creating a secondary water problem while cleaning up the fire damage.
 
-If fire has damaged a home, shop, or outbuilding in Basin City, call Restoration Resource at (509) 528-1166. We're IICRC FSRT certified for fire and smoke restoration and available around the clock to start the assessment, secure the property, and get your claim moving.
+If fire has damaged a home, shop, or outbuilding in Basin City, call Restoration Resource at (509) 528-1166. We're available around the clock to start the assessment, secure the property, and get your claim moving.

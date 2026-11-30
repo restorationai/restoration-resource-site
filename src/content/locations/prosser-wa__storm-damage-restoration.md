@@ -2,7 +2,7 @@
 archetype: "service-area-service"
 title: "24/7 Emergency Storm Damage Restoration in Prosser, WA | Restoration Resource"
 h1: "24/7 Emergency Storm Damage Restoration in Prosser"
-meta_description: "24/7 emergency storm damage restoration in Prosser, WA. IICRC-certified, insurance billing accepted. Call +15095281166."
+meta_description: "24/7 emergency storm damage restoration in Prosser, WA. Insurance billing accepted. Call +15095281166."
 primary_keyword: "storm damage restoration prosser"
 secondary_keywords: ["hurricane damage cleanup", "tornado damage cleanup", "tree damage cleanup", "storm cleanup services", "severe weather damage repair"]
 search_intent: "local_emergency"
@@ -42,4 +42,4 @@ Most storm damage claims in this area come down to proving the sequence: what th
 
 One thing that catches homeowners off guard in Prosser: a windstorm that looks like "just a few shingles gone" often does its real damage underneath, where wind-driven rain gets up under the tab line and saturates the underlayment before anyone notices a ceiling stain. On older Prosser roofs without synthetic underlayment, that saturation can sit for weeks before it shows up indoors, which is why we check attic decking and insulation even on jobs that start as a simple shingle repair.
 
-If a recent storm has left your Prosser property with roof damage, downed trees, or water finding its way inside, call Restoration Resource now. We're available around the clock, carry the IICRC credentials for structural drying and mold prevention that storm water intrusion can trigger, and we'll get a crew assessing the damage and stabilizing the property before it gets worse.
+If a recent storm has left your Prosser property with roof damage, downed trees, or water finding its way inside, call Restoration Resource now. We're available around the clock, follow industry standards for structural drying and mold prevention that storm water intrusion can trigger, and we'll get a crew assessing the damage and stabilizing the property before it gets worse.

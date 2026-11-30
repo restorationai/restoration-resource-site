@@ -2,7 +2,7 @@
 archetype: "service-area-service"
 title: "24/7 Emergency Water Damage Restoration in Kahlotus, WA | Restoration Resource"
 h1: "24/7 Emergency Water Damage Restoration in Kahlotus"
-meta_description: "24/7 emergency water damage restoration in Kahlotus, WA. IICRC-certified, insurance billing accepted. Call +15095281166."
+meta_description: "24/7 emergency water damage restoration in Kahlotus, WA. Insurance billing accepted. Call +15095281166."
 primary_keyword: "water damage restoration kahlotus"
 secondary_keywords: ["water removal", "water extraction", "water cleanup", "structural drying", "water mitigation"]
 search_intent: "local_emergency"
@@ -23,7 +23,7 @@ rendered: true
 <!-- emergency-open -->
 **Water damage emergency in Kahlotus? We answer 24/7.** Call now and our crew heads out to stop the water and start drying your property.
 
-Kahlotus sits out on the Franklin County plateau, far enough from Pasco that a burst pipe or failed well pressure tank can soak a home for hours before anyone notices. Restoration Resource brings IICRC-trained water damage restoration to this part of the county, built around the reality that homes here often run on private wells, septic systems, and crawlspace foundations that don't forgive a slow leak the way city infrastructure might.
+Kahlotus sits out on the Franklin County plateau, far enough from Pasco that a burst pipe or failed well pressure tank can soak a home for hours before anyone notices. Restoration Resource brings water damage restoration to this part of the county, built around the reality that homes here often run on private wells, septic systems, and crawlspace foundations that don't forgive a slow leak the way city infrastructure might.
 
 ## Why Kahlotus Properties See Water Damage
 

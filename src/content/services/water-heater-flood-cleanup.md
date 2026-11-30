@@ -2,7 +2,7 @@
 archetype: "service-landing"
 title: "24/7 Emergency Water Heater Flood Cleanup in Pasco | Restoration Resource"
 h1: "24/7 Emergency Water Heater Flood Cleanup in Pasco"
-meta_description: "24/7 emergency water heater flood cleanup in Pasco and surrounding areas. IICRC-certified, insurance billing accepted. Call +15095281166."
+meta_description: "24/7 emergency water heater flood cleanup in Pasco and surrounding areas. Insurance billing accepted. Call +15095281166."
 primary_keyword: "water heater flood cleanup pasco"
 secondary_keywords: ["water heater leaking", "water heater burst", "flooded water heater", "water heater leak damage"]
 search_intent: "local_emergency"
@@ -35,7 +35,7 @@ The work starts with stopping the source, usually by confirming the shutoff valv
 
 ## What separates a good water heater flood response from a bad one
 
-The most common mistake is treating a water heater leak like a simple mop-up job. Operators who skip moisture mapping often miss water that tracked under a subfloor seam or into an adjoining wall cavity, which shows up weeks later as a musty smell or soft flooring. Another frequent miss: not checking the water heater's drain pan and overflow line, which can mean water traveled further than the visible puddle suggests. Insurance adjusters look for documented moisture readings at the start and end of drying, not just a before-and-after photo, so a thin paper trail can slow down or shrink a claim. Our IICRC-trained technicians (WRT and ASD certified) document moisture content at each affected material before, during, and after drying, which is the record adjusters actually want to see.
+The most common mistake is treating a water heater leak like a simple mop-up job. Operators who skip moisture mapping often miss water that tracked under a subfloor seam or into an adjoining wall cavity, which shows up weeks later as a musty smell or soft flooring. Another frequent miss: not checking the water heater's drain pan and overflow line, which can mean water traveled further than the visible puddle suggests. Insurance adjusters look for documented moisture readings at the start and end of drying, not just a before-and-after photo, so a thin paper trail can slow down or shrink a claim. Our technicians document moisture content at each affected material before, during, and after drying, which is the record adjusters actually want to see.
 
 ## What does water heater flood cleanup cost?
 

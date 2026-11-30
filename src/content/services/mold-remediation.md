@@ -2,7 +2,7 @@
 archetype: "service-landing"
 title: "Mold Remediation in Pasco | Restoration Resource"
 h1: "Mold Remediation in Pasco"
-meta_description: "24/7 mold remediation in Pasco and surrounding areas. IICRC-certified, insurance billing accepted. Call +15095281166."
+meta_description: "24/7 mold remediation in Pasco and surrounding areas. Mold remediation performed per the IICRC S520 standard, insurance billing accepted. Call +15095281166."
 primary_keyword: "mold remediation pasco"
 secondary_keywords: ["mold removal", "black mold remediation", "mold abatement", "mold containment", "mold cleanup"]
 search_intent: "local_health"

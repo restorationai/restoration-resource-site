@@ -2,7 +2,7 @@
 archetype: "service-area-service"
 title: "24/7 Emergency Water Damage Restoration in Basin City, WA | Restoration Resource"
 h1: "24/7 Emergency Water Damage Restoration in Basin City"
-meta_description: "24/7 emergency water damage restoration in Basin City, WA. IICRC-certified, insurance billing accepted. Call +15095281166."
+meta_description: "24/7 emergency water damage restoration in Basin City, WA. Insurance billing accepted. Call +15095281166."
 primary_keyword: "water damage restoration basin city"
 secondary_keywords: ["water removal", "water extraction", "water cleanup", "structural drying", "water mitigation"]
 search_intent: "local_emergency"
@@ -40,4 +40,4 @@ Our base in Pasco puts us a straightforward drive from Basin City, and we treat 
 
 One thing that catches homeowners off guard in Basin City: because so many properties rely on private wells rather than municipal water, a failed pressure tank or pump switch can keep pushing water into a structure well after the initial leak would have stopped on a city system. If your water pressure suddenly spikes or drops right before you notice standing water, it's worth having your well system inspected alongside the structural drying, since the two problems are often connected.
 
-If water is actively spreading through your Basin City home or outbuilding, don't wait on it to dry on its own. Restoration Resource is IICRC Certified and licensed (#RESTORL764CE) to handle extraction, structural drying, and the insurance documentation that goes with it. Call (509) 528-1166 and we'll walk you through what to do before our crew arrives.
+If water is actively spreading through your Basin City home or outbuilding, don't wait on it to dry on its own. Restoration Resource is licensed (#RESTORL764CE) to handle extraction, structural drying, and the insurance documentation that goes with it. Call (509) 528-1166 and we'll walk you through what to do before our crew arrives.

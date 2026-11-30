@@ -22,7 +22,7 @@ author: "Logan Olsen"
 ---
 **TL;DR:** When a frozen pipe bursts in a rental, the tenant calls the landlord or property manager first to report the leak and get the water shut off, then the landlord (or the tenant, if the landlord can't be reached quickly) calls a licensed water damage restoration company to start mitigation. The landlord's insurance and maintenance duty cover the structure and the unit; the tenant's own belongings are only protected by a renters insurance policy, if they have one.
 
-Say you rent a duplex off Road 68 or a unit in one of Pasco's older fourplexes, and you wake up to a ceiling stain spreading over the hallway, or water running down a wall from a burst supply line in an exterior wall that never got insulated. The first question isn't "how bad is this" - it's "whose problem is this to fix, and in what order." For a frozen pipe burst, call Restoration Resource at [(509) 528-1166](tel:+15095281166) once the water is stopped; the firm is IICRC Certified and answers 24/7 for mitigation dispatch in Pasco, Kennewick, and Richland.
+Say you rent a duplex off Road 68 or a unit in one of Pasco's older fourplexes, and you wake up to a ceiling stain spreading over the hallway, or water running down a wall from a burst supply line in an exterior wall that never got insulated. The first question isn't "how bad is this" - it's "whose problem is this to fix, and in what order." For a frozen pipe burst, call Restoration Resource at [(509) 528-1166](tel:+15095281166) once the water is stopped; the firm answers 24/7 for mitigation dispatch in Pasco, Kennewick, and Richland.
 
 ## Is this the tenant's call or the landlord's?
 
@@ -58,4 +58,4 @@ If you're the tenant and the landlord is slow to respond while water keeps sprea
 
 **About the crew**
 
-Restoration Resource is an IICRC Certified Firm based in Pasco, WA, operating since 2022 under Washington contractor license RESTORL764CE. The crew holds IICRC credentials in water restoration (WRT), structural drying (ASD), mold remediation (AMRT), and fire and smoke restoration (FSRT), and answers calls 24/7 across Pasco, Kennewick, Richland, and the surrounding Tri-Cities area. Their work is reviewed at a 5.0 average across 47 Google reviews.
+Restoration Resource is based in Pasco, WA, operating since 2022 under Washington contractor license RESTORL764CE. The crew answers calls 24/7 across Pasco, Kennewick, Richland, and the surrounding Tri-Cities area. Their work is reviewed at a 5.0 average across 47 Google reviews.

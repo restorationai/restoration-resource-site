@@ -2,7 +2,7 @@
 archetype: "service-area-service"
 title: "24/7 Emergency Water Damage Restoration in West Richland, WA | Restoration Resource"
 h1: "24/7 Emergency Water Damage Restoration in West Richland"
-meta_description: "24/7 emergency water damage restoration in West Richland, WA. IICRC-certified, insurance billing accepted. Call +15095281166."
+meta_description: "24/7 emergency water damage restoration in West Richland, WA. Insurance billing accepted. Call +15095281166."
 primary_keyword: "water damage restoration west richland"
 secondary_keywords: ["water removal", "water extraction", "water cleanup", "structural drying", "water mitigation"]
 search_intent: "local_emergency"
@@ -40,4 +40,4 @@ Many of West Richland's newer subdivisions are part of homeowners' associations 
 
 One detail we watch for specifically in West Richland: homes built during the 2000s-2010s expansion often used PEX plumbing run through tight wall cavities with minimal insulation at exterior-facing runs. In a hard freeze, those runs are more likely to split than older rigid copper, and because PEX failures tend to be pinhole leaks rather than clean breaks, the leak can run for hours before anyone notices the pressure drop or the stain on drywall. If your home was built in that window and you notice a soft spot in flooring near an exterior wall, it's worth having it checked before it becomes a larger loss.
 
-Water does not wait for business hours, and neither do we. If you're dealing with a burst pipe, a failed water heater, or standing water anywhere in West Richland, call Restoration Resource at +1 (509) 528-1166. Our IICRC-trained team handles the water extraction, structural drying, and insurance documentation so you're not managing the whole process alone.
+Water does not wait for business hours, and neither do we. If you're dealing with a burst pipe, a failed water heater, or standing water anywhere in West Richland, call Restoration Resource at +1 (509) 528-1166. Our team handles the water extraction, structural drying, and insurance documentation so you're not managing the whole process alone.

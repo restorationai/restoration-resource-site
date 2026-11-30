@@ -2,7 +2,7 @@
 archetype: "service-area-service"
 title: "24/7 Emergency Water Damage Restoration in Finley, WA | Restoration Resource"
 h1: "24/7 Emergency Water Damage Restoration in Finley"
-meta_description: "24/7 emergency water damage restoration in Finley, WA. IICRC-certified, insurance billing accepted. Call +15095281166."
+meta_description: "24/7 emergency water damage restoration in Finley, WA. Insurance billing accepted. Call +15095281166."
 primary_keyword: "water damage restoration finley"
 secondary_keywords: ["water removal", "water extraction", "water cleanup", "structural drying", "water mitigation"]
 search_intent: "local_emergency"
@@ -38,4 +38,4 @@ Our crews are based in Pasco, a short drive from Finley along local Benton Count
 
 A detail that matters in Finley and doesn't come up in denser parts of the Tri-Cities: well-fed homes often have a pressure tank in an unheated utility room or outbuilding, and a cracked tank or fitting can run for hours before anyone hears it, since there's no city water meter ticking away to flag the loss. We check that equipment early in any Finley call, even when the reported problem is a kitchen or bathroom leak, because a second active source on the property is common in homes with private water systems.
 
-If water is moving through your Finley home or outbuilding right now, don't wait for it to find its own stopping point. Restoration Resource is IICRC Certified and licensed (#RESTORL764CE) to handle extraction, structural drying, and the insurance documentation that comes with it, call +1 (509) 528-1166 and we'll walk you through what to do before the truck even arrives.
+If water is moving through your Finley home or outbuilding right now, don't wait for it to find its own stopping point. Restoration Resource is licensed (#RESTORL764CE) to handle extraction, structural drying, and the insurance documentation that comes with it, call +1 (509) 528-1166 and we'll walk you through what to do before the truck even arrives.

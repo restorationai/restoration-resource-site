@@ -2,7 +2,7 @@
 archetype: "service-area-service"
 title: "24/7 Emergency Storm Damage Restoration in Finley, WA | Restoration Resource"
 h1: "24/7 Emergency Storm Damage Restoration in Finley"
-meta_description: "24/7 emergency storm damage restoration in Finley, WA. IICRC-certified, insurance billing accepted. Call +15095281166."
+meta_description: "24/7 emergency storm damage restoration in Finley, WA. Insurance billing accepted. Call +15095281166."
 primary_keyword: "storm damage restoration finley"
 secondary_keywords: ["hurricane damage cleanup", "tornado damage cleanup", "tree damage cleanup", "storm cleanup services", "severe weather damage repair"]
 search_intent: "local_emergency"
@@ -36,7 +36,7 @@ Our crews run storm calls out of Pasco, down through Kennewick and along the Yak
 
 ## Insurance Coordination for Finley Storm Claims
 
-Storm claims out here often involve more than one structure on a single policy, a house, a detached shop, maybe a pump house or equipment shed near an irrigation line. We photograph and document each affected structure separately so your adjuster has a clear record of what the storm actually touched, not just the main residence. As an IICRC Certified Firm and licensed contractor (#RESTORL764CE), we work directly with most major carriers to keep the paperwork moving while the drying and repair work is underway.
+Storm claims out here often involve more than one structure on a single policy, a house, a detached shop, maybe a pump house or equipment shed near an irrigation line. We photograph and document each affected structure separately so your adjuster has a clear record of what the storm actually touched, not just the main residence. As a licensed contractor (#RESTORL764CE), we work directly with most major carriers to keep the paperwork moving while the drying and repair work is underway.
 
 ## Local note
 

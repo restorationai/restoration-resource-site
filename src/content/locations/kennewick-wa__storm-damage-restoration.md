@@ -2,7 +2,7 @@
 archetype: "service-area-service"
 title: "24/7 Emergency Storm Damage Restoration in Kennewick, WA | Restoration Resource"
 h1: "24/7 Emergency Storm Damage Restoration in Kennewick"
-meta_description: "24/7 emergency storm damage restoration in Kennewick, WA. IICRC-certified, insurance billing accepted. Call +15095281166."
+meta_description: "24/7 emergency storm damage restoration in Kennewick, WA. Insurance billing accepted. Call +15095281166."
 primary_keyword: "storm damage restoration kennewick"
 secondary_keywords: ["hurricane damage cleanup", "tornado damage cleanup", "tree damage cleanup", "storm cleanup services", "severe weather damage repair"]
 search_intent: "local_emergency"

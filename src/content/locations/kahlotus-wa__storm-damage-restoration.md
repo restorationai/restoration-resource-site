@@ -2,7 +2,7 @@
 archetype: "service-area-service"
 title: "24/7 Emergency Storm Damage Restoration in Kahlotus, WA | Restoration Resource"
 h1: "24/7 Emergency Storm Damage Restoration in Kahlotus"
-meta_description: "24/7 emergency storm damage restoration in Kahlotus, WA. IICRC-certified, insurance billing accepted. Call +15095281166."
+meta_description: "24/7 emergency storm damage restoration in Kahlotus, WA. Insurance billing accepted. Call +15095281166."
 primary_keyword: "storm damage restoration kahlotus"
 secondary_keywords: ["hurricane damage cleanup", "tornado damage cleanup", "tree damage cleanup", "storm cleanup services", "severe weather damage repair"]
 search_intent: "local_emergency"

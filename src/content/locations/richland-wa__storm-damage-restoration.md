@@ -2,7 +2,7 @@
 archetype: "service-area-service"
 title: "24/7 Emergency Storm Damage Restoration in Richland, WA | Restoration Resource"
 h1: "24/7 Emergency Storm Damage Restoration in Richland"
-meta_description: "24/7 emergency storm damage restoration in Richland, WA. IICRC-certified, insurance billing accepted. Call +15095281166."
+meta_description: "24/7 emergency storm damage restoration in Richland, WA. Insurance billing accepted. Call +15095281166."
 primary_keyword: "storm damage restoration richland"
 secondary_keywords: ["hurricane damage cleanup", "tornado damage cleanup", "tree damage cleanup", "storm cleanup services", "severe weather damage repair"]
 search_intent: "local_emergency"
@@ -28,7 +28,7 @@ Richland sits in the high desert of the Columbia Basin, and that geography drive
 
 ## Our Storm Damage Restoration Process in Richland
 
-The first call usually covers a damaged roof, a fallen tree limb, or windows broken by flying debris, so our crews arrive prepared to tarp and board before anything else. Because Richland's hot, dry air pulls moisture out of water-damaged materials faster than a humid climate would, we move quickly to extract standing water and set containment before the sun and wind finish the job in an uneven, damaging way, pulling surface layers dry while leaves subfloor and framing saturated. Once the structure is secured, our IICRC-trained technicians document every affected material, remove debris, and begin structural drying using the same S500-standard protocols regardless of whether the loss started with hail, wind, or a tree through the roof. We coordinate tree removal, tarping, and reconstruction scheduling so a homeowner isn't juggling three separate contractors during an already stressful week.
+The first call usually covers a damaged roof, a fallen tree limb, or windows broken by flying debris, so our crews arrive prepared to tarp and board before anything else. Because Richland's hot, dry air pulls moisture out of water-damaged materials faster than a humid climate would, we move quickly to extract standing water and set containment before the sun and wind finish the job in an uneven, damaging way, pulling surface layers dry while leaves subfloor and framing saturated. Once the structure is secured, our trained technicians document every affected material, remove debris, and begin structural drying using the same S500-standard protocols regardless of whether the loss started with hail, wind, or a tree through the roof. We coordinate tree removal, tarping, and reconstruction scheduling so a homeowner isn't juggling three separate contractors during an already stressful week.
 
 ## Reaching Richland from Pasco
 
@@ -42,4 +42,4 @@ Most Richland homeowners' policies cover wind and hail damage, but adjusters wan
 
 Richland's housing stock includes a meaningful number of mid-20th-century homes, including the city's well-known "alphabet houses" built in the 1940s for Hanford-era workers. Those homes often have older roof decking and original fascia that wasn't built for today's wind-rated shingle systems, so even a moderate windstorm can lift material that a newer roof would shrug off; we check decking condition before any tarp goes down so we're not fastening into wood that's already compromised.
 
-If a storm has left your Richland roof tarped, a tree across your yard, or water finding its way into rooms it's never touched before, don't wait for the next system to roll through the basin and make it worse. Restoration Resource is a licensed contractor (WA #RESTORL764CE) and an IICRC Certified Firm, and we're reachable at (509) 528-1166 around the clock for storm damage response across Richland.
+If a storm has left your Richland roof tarped, a tree across your yard, or water finding its way into rooms it's never touched before, don't wait for the next system to roll through the basin and make it worse. Restoration Resource is a licensed contractor (WA #RESTORL764CE), and we're reachable at (509) 528-1166 around the clock for storm damage response across Richland.

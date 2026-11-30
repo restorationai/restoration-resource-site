@@ -2,7 +2,7 @@
 archetype: "service-area-service"
 title: "24/7 Emergency Water Cleanup in Basin City, WA | Restoration Resource"
 h1: "24/7 Emergency Water Cleanup in Basin City"
-meta_description: "24/7 emergency water cleanup in Basin City, WA. IICRC-certified, insurance billing accepted. Call +15095281166."
+meta_description: "24/7 emergency water cleanup in Basin City, WA. Insurance billing accepted. Call +15095281166."
 primary_keyword: "emergency water cleanup basin city"
 secondary_keywords: ["water cleanup", "water damage cleanup", "water clean up", "emergency water cleanup", "flood water cleanup", "standing water removal"]
 search_intent: "local_emergency"

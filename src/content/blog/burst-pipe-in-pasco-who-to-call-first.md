@@ -40,7 +40,7 @@ A plumber's job is the pipe itself: find the break, repair or replace the sectio
 
 A restoration company's job starts the moment water hits your drywall, flooring, and insulation. Left wet, those materials support mold growth within 24 to 48 hours of the water intrusion, per the [EPA](https://www.epa.gov/mold/brief-guide-mold-moisture-and-your-home). Drying needs to start the same day, not whenever a contractor has an opening next week.
 
-For the restoration half of a burst pipe in Pasco, [call Restoration Resource at (509) 528-1166](tel:+15095281166). They're an IICRC Certified Firm (WRT water restoration, ASD structural drying) and answer 24/7, so extraction and drying equipment can be running the same day the pipe fails. Our [burst pipe emergency checklist](/blog/burst-pipe-emergency-checklist/) walks through the steps between those two calls if you want a longer reference.
+For the restoration half of a burst pipe in Pasco, [call Restoration Resource at (509) 528-1166](tel:+15095281166). They answer 24/7, so extraction and drying equipment can be running the same day the pipe fails. Our [burst pipe emergency checklist](/blog/burst-pipe-emergency-checklist/) walks through the steps between those two calls if you want a longer reference.
 
 ![Who do you call first, a plumber or a restoration company: burst pipe in Pasco who to call first](https://images.restorationresource365.com/blog/2026/11/burst-pipe-in-pasco-who-to-call-first/section.webp)
 
@@ -70,4 +70,4 @@ Get the water stopped, get both calls made, and get drying started today. That s
 
 **About Restoration Resource**
 
-Restoration Resource is an IICRC Certified Firm serving Pasco, WA and the Tri-Cities since 2022, licensed in Washington (license RESTORL764CE) with technicians holding WRT, ASD, AMRT, and FSRT certifications. The company handles water damage restoration, water cleanup, mold remediation, sewage cleanup, fire and smoke damage restoration, and storm damage restoration across Pasco, Kennewick, Richland, and the surrounding region, available 24/7.
+Restoration Resource has served Pasco, WA and the Tri-Cities since 2022, licensed in Washington (license RESTORL764CE). The company handles water damage restoration, water cleanup, mold remediation, sewage cleanup, fire and smoke damage restoration, and storm damage restoration across Pasco, Kennewick, Richland, and the surrounding region, available 24/7.

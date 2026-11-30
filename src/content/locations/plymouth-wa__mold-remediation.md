@@ -2,7 +2,7 @@
 archetype: "service-area-service"
 title: "Mold Remediation in Plymouth, WA | Restoration Resource"
 h1: "Mold Remediation in Plymouth"
-meta_description: "24/7 mold remediation in Plymouth, WA. IICRC-certified, insurance billing accepted. Call +15095281166."
+meta_description: "24/7 mold remediation in Plymouth, WA. Insurance billing accepted. Call +15095281166."
 primary_keyword: "mold remediation plymouth"
 secondary_keywords: ["mold removal", "black mold remediation", "mold abatement", "mold containment", "mold cleanup"]
 search_intent: "local_health"
@@ -38,4 +38,4 @@ Our crews are based out of Pasco, a short run along the river corridor into Plym
 
 One thing that catches homeowners off guard here: because Plymouth's outdoor air is so dry, indoor condensation on cold surfaces, like an uninsulated water line or a poorly sealed window, stands out more starkly against the surrounding humidity than it would in a wetter region, and it's often the first visible sign of a problem that's already been developing inside a wall cavity for weeks. We check those cold-surface points early in every inspection because they tend to point straight to the source.
 
-If you've got a musty smell, visible spotting, or a known leak that's gone untreated near the Columbia River corridor in Plymouth, it's worth getting ahead of it before the next material inspection turns into a full tear-out. Restoration Resource is licensed under #RESTORL764CE and IICRC AMRT certified for mold work, and we're available to talk through what you're seeing and schedule an inspection for your Plymouth property.
+If you've got a musty smell, visible spotting, or a known leak that's gone untreated near the Columbia River corridor in Plymouth, it's worth getting ahead of it before the next material inspection turns into a full tear-out. Restoration Resource is licensed under #RESTORL764CE, and we're available to talk through what you're seeing and schedule an inspection for your Plymouth property.

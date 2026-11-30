@@ -2,7 +2,7 @@
 archetype: "service-area-service"
 title: "24/7 Emergency Water Damage Restoration in Burbank, WA | Restoration Resource"
 h1: "24/7 Emergency Water Damage Restoration in Burbank"
-meta_description: "24/7 emergency water damage restoration in Burbank, WA. IICRC-certified, insurance billing accepted. Call +15095281166."
+meta_description: "24/7 emergency water damage restoration in Burbank, WA. Insurance billing accepted. Call +15095281166."
 primary_keyword: "water damage restoration burbank"
 secondary_keywords: ["water removal", "water extraction", "water cleanup", "structural drying", "water mitigation"]
 search_intent: "local_emergency"
@@ -20,7 +20,7 @@ state: "WA"
 service_display: "Water Damage Restoration"
 rendered: true
 ---
-**Water damage emergency in Burbank?** Call now, we answer 24/7. Burbank sits along the Columbia River in Walla Walla County, where rural acreage, well water, and septic systems are far more common than municipal infrastructure, and that changes how a water loss behaves and how it needs to be handled. A failed sump pump or a cracked supply line here doesn't just mean wet flooring, it can mean water finding its way into a crawlspace built on sandy river-bottom soil, or backing up through a septic line that wasn't designed for the extra load. Restoration Resource brings IICRC-trained crews out from Pasco to pull water, dry structures, and get ahead of secondary damage before it spreads further than it has to.
+**Water damage emergency in Burbank?** Call now, we answer 24/7. Burbank sits along the Columbia River in Walla Walla County, where rural acreage, well water, and septic systems are far more common than municipal infrastructure, and that changes how a water loss behaves and how it needs to be handled. A failed sump pump or a cracked supply line here doesn't just mean wet flooring, it can mean water finding its way into a crawlspace built on sandy river-bottom soil, or backing up through a septic line that wasn't designed for the extra load. Restoration Resource brings crews out from Pasco to pull water, dry structures, and get ahead of secondary damage before it spreads further than it has to.
 
 ## Why Burbank Properties See Water Damage Issues
 

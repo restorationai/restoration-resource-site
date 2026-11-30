@@ -2,7 +2,7 @@
 archetype: "service-landing"
 title: "24/7 Emergency Burst Pipe Cleanup and Repair in Pasco | Restoration Resource"
 h1: "24/7 Emergency Burst Pipe Cleanup and Repair in Pasco"
-meta_description: "24/7 emergency burst pipe cleanup and repair in Pasco and surrounding areas. IICRC-certified, insurance billing accepted. Call +15095281166."
+meta_description: "24/7 emergency burst pipe cleanup and repair in Pasco and surrounding areas. Insurance billing accepted. Call +15095281166."
 primary_keyword: "burst pipe cleanup and repair pasco"
 secondary_keywords: ["burst pipe cleanup", "pipe burst emergency", "pipe break water damage", "water line break", "emergency pipe repair"]
 search_intent: "local_emergency"

@@ -2,7 +2,7 @@
 archetype: "service-landing"
 title: "24/7 Emergency Water Cleanup in Pasco | Restoration Resource"
 h1: "24/7 Emergency Water Cleanup in Pasco"
-meta_description: "24/7 emergency water cleanup in Pasco and surrounding areas. IICRC-certified, insurance billing accepted. Call +15095281166."
+meta_description: "24/7 emergency water cleanup in Pasco and surrounding areas. Insurance billing accepted. Call +15095281166."
 primary_keyword: "emergency water cleanup pasco"
 secondary_keywords: ["water cleanup", "water damage cleanup", "water clean up", "emergency water cleanup", "flood water cleanup", "standing water removal"]
 search_intent: "local_emergency"
@@ -37,7 +37,7 @@ Drying itself is a monitored process, not a single visit. Air movers and low-gra
 
 The most common mistake is treating the visible puddle as the whole job. Water follows gravity and capillary action into places a shop vac never reaches, under cabinet toe-kicks, inside wall insulation, beneath engineered flooring. A response that stops once the surface looks dry often leaves enough residual moisture for mold to start colonizing within 24 to 48 hours, which is a separate and more expensive problem to fix later.
 
-A second gap shows up in documentation. Insurance adjusters expect daily moisture readings, photos of equipment placement, and a clear record of which materials were dried versus removed. Without that paper trail, claims get delayed or partially denied because there's no evidence the drying was monitored to completion rather than eyeballed once and left running. Our technicians hold IICRC WRT and ASD certifications specifically because structural drying is a measurable process, not a guess, and that measurement is what protects the claim.
+A second gap shows up in documentation. Insurance adjusters expect daily moisture readings, photos of equipment placement, and a clear record of which materials were dried versus removed. Without that paper trail, claims get delayed or partially denied because there's no evidence the drying was monitored to completion rather than eyeballed once and left running. Our technicians follow a measurable structural drying process, not a guess, and that measurement is what protects the claim.
 
 ## What does Emergency Water Cleanup cost?
 

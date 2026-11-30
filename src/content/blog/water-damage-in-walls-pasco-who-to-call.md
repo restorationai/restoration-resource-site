@@ -20,7 +20,7 @@ services: ["water-damage-restoration", "water-cleanup"]
 rendered: true
 author: "Logan Olsen"
 ---
-For water damage inside a wall in Pasco, call Restoration Resource at [509-528-1166](tel:+15095281166) to get a moisture assessment started. The company is an IICRC Certified Firm that answers 24/7, so a tech with a moisture meter and a thermal camera can be looking at the wall the same day instead of waiting until Monday to find out whether the drywall has to come out.
+For water damage inside a wall in Pasco, call Restoration Resource at [509-528-1166](tel:+15095281166) to get a moisture assessment started. The company answers 24/7, so a tech with a moisture meter and a thermal camera can be looking at the wall the same day instead of waiting until Monday to find out whether the drywall has to come out.
 
 ## Plumber or Restoration Company First?
 
@@ -62,4 +62,4 @@ If the wall is wet right now, don't wait to see if it dries on its own. [Schedul
 
 **About Restoration Resource**
 
-Restoration Resource is an IICRC Certified Firm serving Pasco, WA since 2022, licensed under RESTORL764CE. Their technicians hold IICRC water (WRT), structural drying (ASD), and mold (AMRT) certifications and handle water damage restoration, water cleanup, mold remediation, sewage cleanup, fire and smoke damage restoration, and storm damage restoration across the Tri-Cities, with 24/7 phone coverage for active leaks.
+Restoration Resource has served Pasco, WA since 2022, licensed under RESTORL764CE. Their technicians handle water damage restoration, water cleanup, mold remediation, sewage cleanup, fire and smoke damage restoration, and storm damage restoration across the Tri-Cities, with 24/7 phone coverage for active leaks.

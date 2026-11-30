@@ -2,7 +2,7 @@
 archetype: "service-area-service"
 title: "24/7 Emergency Water Cleanup in Connell, WA | Restoration Resource"
 h1: "24/7 Emergency Water Cleanup in Connell"
-meta_description: "24/7 emergency water cleanup in Connell, WA. IICRC-certified, insurance billing accepted. Call +15095281166."
+meta_description: "24/7 emergency water cleanup in Connell, WA. Insurance billing accepted. Call +15095281166."
 primary_keyword: "emergency water cleanup connell"
 secondary_keywords: ["water cleanup", "water damage cleanup", "water clean up", "emergency water cleanup", "flood water cleanup", "standing water removal"]
 search_intent: "local_emergency"
@@ -20,7 +20,7 @@ state: "WA"
 service_display: "Emergency Water Cleanup"
 rendered: true
 ---
-**Water in the house in Connell doesn't wait for business hours, and neither do we.** Franklin County's swing between bone-dry summers and hard winter freezes puts unusual stress on plumbing, and when a pipe lets go in a slab-on-grade home or a crawlspace under an older farmhouse, the water finds every low point fast. If you're standing in it right now, call Restoration Resource at (509) 528-1166. We answer 24/7 and bring IICRC-trained technicians who know how water behaves differently out here than it does on the wet side of the state.
+**Water in the house in Connell doesn't wait for business hours, and neither do we.** Franklin County's swing between bone-dry summers and hard winter freezes puts unusual stress on plumbing, and when a pipe lets go in a slab-on-grade home or a crawlspace under an older farmhouse, the water finds every low point fast. If you're standing in it right now, call Restoration Resource at (509) 528-1166. We answer 24/7 and bring experienced technicians who know how water behaves differently out here than it does on the wet side of the state.
 
 ## Why Connell Properties See Water Cleanup Issues
 

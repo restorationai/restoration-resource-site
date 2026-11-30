@@ -2,7 +2,7 @@
 archetype: "service-area-service"
 title: "24/7 Emergency Fire Damage Restoration in Kahlotus, WA | Restoration Resource"
 h1: "24/7 Emergency Fire Damage Restoration in Kahlotus"
-meta_description: "24/7 emergency fire damage restoration in Kahlotus, WA. IICRC-certified, insurance billing accepted. Call +15095281166."
+meta_description: "24/7 emergency fire damage restoration in Kahlotus, WA. Insurance billing accepted. Call +15095281166."
 primary_keyword: "fire damage restoration kahlotus"
 secondary_keywords: ["fire cleanup", "fire and smoke restoration", "structural fire damage", "post-fire restoration", "fire damage repair"]
 search_intent: "local_emergency"
@@ -41,4 +41,4 @@ We run fire damage calls out of Pasco through the Snake River country toward Kah
 
 One thing that catches homeowners off guard: a fire that starts in a detached shop or machine shed on a Kahlotus property can push smoke into the main house through shared electrical conduit or simply through open air during a wind event, even when the fire never physically reaches the home. We test and treat the main structure for smoke odor in those cases even if it looks untouched, because skipping that step is how a fire claim turns into a mold or odor callback months later.
 
-If fire or smoke has touched your Kahlotus property, don't wait on cleanup. Soot is acidic and keeps etching into metal, glass, and finishes the longer it sits, and our IICRC-certified crew is available 24/7 to start mitigation, document the loss for your insurance carrier, and get your property and outbuildings back to pre-fire condition.
+If fire or smoke has touched your Kahlotus property, don't wait on cleanup. Soot is acidic and keeps etching into metal, glass, and finishes the longer it sits, and our crew is available 24/7 to start mitigation, document the loss for your insurance carrier, and get your property and outbuildings back to pre-fire condition.

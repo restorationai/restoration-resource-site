@@ -2,7 +2,7 @@
 archetype: "service-area-service"
 title: "24/7 Emergency Water Damage Restoration in Prosser, WA | Restoration Resource"
 h1: "24/7 Emergency Water Damage Restoration in Prosser"
-meta_description: "24/7 emergency water damage restoration in Prosser, WA. IICRC-certified, insurance billing accepted. Call +15095281166."
+meta_description: "24/7 emergency water damage restoration in Prosser, WA. Insurance billing accepted. Call +15095281166."
 primary_keyword: "water damage restoration prosser"
 secondary_keywords: ["water removal", "water extraction", "water cleanup", "structural drying", "water mitigation"]
 search_intent: "local_emergency"
@@ -42,4 +42,4 @@ Most homeowner claims we handle in Prosser involve the same documentation insure
 
 A good number of Prosser properties still rely on private wells and septic systems rather than city utilities, particularly outside the core grid downtown. When a water loss involves well water, we flag it differently on the drying report since sediment and mineral content in valley well water behaves differently in porous materials like drywall and insulation than treated municipal water does, and it can leave a chalky residue that's easy to mistake for mold bloom if you don't know what you're looking at.
 
-If water is actively spreading through your Prosser home or outbuilding right now, stop reading and call. Our WRT- and ASD-trained technicians can start extraction and drying the same day, document everything your carrier will ask for, and walk you through what the next 48 hours of drying actually looks like.
+If water is actively spreading through your Prosser home or outbuilding right now, stop reading and call. Our technicians can start extraction and drying the same day, document everything your carrier will ask for, and walk you through what the next 48 hours of drying actually looks like.

@@ -2,7 +2,7 @@
 archetype: "service-area-service"
 title: "Emergency Sewage Cleanup and Sanitization in Highland, WA | Restoration Resource"
 h1: "24/7 Emergency Sewage Cleanup and Sanitization in Highland"
-meta_description: "24/7 emergency sewage cleanup and sanitization in Highland, WA. IICRC-certified, insurance billing accepted. Call +15095281166."
+meta_description: "24/7 emergency sewage cleanup and sanitization in Highland, WA. Insurance billing accepted. Call +15095281166."
 primary_keyword: "sewage cleanup and sanitization highland"
 secondary_keywords: ["sewage backup cleanup", "raw sewage removal", "septic overflow cleanup", "sewer line backup", "sanitization services"]
 search_intent: "local_emergency"
@@ -32,7 +32,7 @@ Every job starts with containment. We isolate the affected area to stop contamin
 
 ## Reaching Highland from Pasco
 
-Highland sits close enough to our Pasco base that we treat it as core coverage rather than an outlying call. Crews travel along the regional highway corridors connecting the Tri-Cities area, which keeps us within easy reach whether the property is a farmhouse on a larger rural parcel or a newer home closer to town. Because we're IICRC Certified Firm and licensed under #RESTORL764CE, we can move straight into mitigation on arrival instead of waiting on separate inspection visits, which matters when sewage exposure is actively spreading through a structure.
+Highland sits close enough to our Pasco base that we treat it as core coverage rather than an outlying call. Crews travel along the regional highway corridors connecting the Tri-Cities area, which keeps us within easy reach whether the property is a farmhouse on a larger rural parcel or a newer home closer to town. Because we're licensed under #RESTORL764CE, we can move straight into mitigation on arrival instead of waiting on separate inspection visits, which matters when sewage exposure is actively spreading through a structure.
 
 ## Local note
 

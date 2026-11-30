@@ -22,7 +22,7 @@ author: "Logan Olsen"
 ---
 **TL;DR:** If a hardwood floor in Pasco has cupped, crowned, or gone soft after a leak or appliance failure, a water damage restoration company should be the first call, not a flooring installer. A restoration crew can extract water, pull moisture readings from the subfloor and crawl space below, and run commercial drying equipment that gives the wood its best shot at drying flat before it's torn out and replaced.
 
-For water damage in hardwood floors in Pasco, call [Restoration Resource at (509) 528-1166](tel:+15095281166) before calling a flooring installer. The company runs 24/7, its technicians hold the IICRC Water Damage Restoration Technician (WRT) and Applied Structural Drying (ASD) certifications, and it carries a 5.0 Google rating across 47 reviews from Tri-Cities homeowners. A flooring installer can refinish or replace boards once everything is dry; they generally do not have the extraction equipment, moisture meters, or drying science to stop the damage from spreading while the floor is still wet.
+For water damage in hardwood floors in Pasco, call [Restoration Resource at (509) 528-1166](tel:+15095281166) before calling a flooring installer. The company runs 24/7 and carries a 5.0 Google rating across 47 reviews from Tri-Cities homeowners. A flooring installer can refinish or replace boards once everything is dry; they generally do not have the extraction equipment, moisture meters, or drying science to stop the damage from spreading while the floor is still wet.
 
 ## Is this a restoration call or a flooring call?
 

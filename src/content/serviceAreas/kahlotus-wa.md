@@ -2,7 +2,7 @@
 archetype: "service-area"
 title: "Restoration Services in Kahlotus, WA | Restoration Resource"
 h1: "Restoration Services in Kahlotus"
-meta_description: "Serving Kahlotus, WA with 24/7 water, fire, mold, and storm damage restoration. IICRC-certified team. Call +15095281166."
+meta_description: "Serving Kahlotus, WA with 24/7 water, fire, mold, and storm damage restoration. Call +15095281166."
 primary_keyword: "restoration services kahlotus"
 secondary_keywords: ["kahlotus restoration company", "damage restoration kahlotus", "kahlotus disaster restoration"]
 search_intent: "local_commercial"
@@ -31,7 +31,7 @@ Water damage restoration in Kahlotus often starts with a frozen or burst pipe ra
 
 Fire and smoke damage work here frequently involves wildfire smoke infiltration as much as structure fires. Even a home untouched by flame can need soot and odor remediation in HVAC systems, fabrics, and wall cavities after a smoke-heavy fire season.
 
-Mold remediation in Kahlotus usually traces back to a slow leak under a mobile home, a crawlspace vapor barrier that failed years ago, or condensation in a poorly vented outbuilding. We inspect, contain, and remove affected material following IICRC-based drying and remediation protocols.
+Mold remediation in Kahlotus usually traces back to a slow leak under a mobile home, a crawlspace vapor barrier that failed years ago, or condensation in a poorly vented outbuilding. We inspect, contain, and remove affected material following industry standards for drying and remediation.
 
 Biohazard and sewage cleanup covers septic backups, well-water contamination events, and other trauma or biohazard situations that require trained handling and proper disposal rather than a homeowner trying to manage it themselves.
 

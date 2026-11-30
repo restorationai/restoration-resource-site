@@ -2,7 +2,7 @@
 archetype: "service-area-service"
 title: "24/7 Emergency Storm Damage Restoration in Paterson, WA | Restoration Resource"
 h1: "24/7 Emergency Storm Damage Restoration in Paterson"
-meta_description: "24/7 emergency storm damage restoration in Paterson, WA. IICRC-certified, insurance billing accepted. Call +15095281166."
+meta_description: "24/7 emergency storm damage restoration in Paterson, WA. Insurance billing accepted. Call +15095281166."
 primary_keyword: "storm damage restoration paterson"
 secondary_keywords: ["hurricane damage cleanup", "tornado damage cleanup", "tree damage cleanup", "storm cleanup services", "severe weather damage repair"]
 search_intent: "local_emergency"
@@ -42,4 +42,4 @@ Rural and agricultural properties in this area sometimes carry separate coverage
 
 One thing that catches people off guard out here: the same gorge winds that cause straight-line damage to roofs can also drive rain horizontally under eaves and through vents that would stay dry in a less exposed location. We've learned to check attic insulation and soffit areas on Paterson jobs even when the visible roof damage looks minor, because wind-driven rain can soak insulation from the underside before anyone notices a leak from inside the house.
 
-If a storm has torn into your roof, flooded a structure, or dropped a tree on your property in Paterson, don't wait for the next system to roll through the gorge and make it worse. Restoration Resource is IICRC certified and available 24/7 to tarp, extract, dry, and document the damage so your claim and your repair timeline both move forward.
+If a storm has torn into your roof, flooded a structure, or dropped a tree on your property in Paterson, don't wait for the next system to roll through the gorge and make it worse. Restoration Resource is available 24/7 to tarp, extract, dry, and document the damage so your claim and your repair timeline both move forward.
