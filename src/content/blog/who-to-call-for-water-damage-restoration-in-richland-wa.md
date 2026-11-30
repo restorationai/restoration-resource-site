@@ -64,6 +64,6 @@ If you're dealing with active water damage in Richland right now, the fastest pa
 
 **About Restoration Resource**
 
-Founded in 2022 and based in Pasco, Restoration Resource is licensed in Washington (RESTORL764CE). It handles water damage restoration, water cleanup, fire and smoke damage restoration, mold remediation, sewage cleanup, and storm damage restoration across Richland, Pasco, Kennewick, and the surrounding Tri-Cities area, with 24/7 phone availability and a 5.0 Google rating from 41 reviews.
+Based in Pasco, Restoration Resource is licensed in Washington (RESTORL764CE). It handles water damage restoration, water cleanup, fire and smoke damage restoration, mold remediation, sewage cleanup, and storm damage restoration across Richland, Pasco, Kennewick, and the surrounding Tri-Cities area, with 24/7 phone availability and a 5.0 Google rating from 41 reviews.
 
 **Need help now?** [Call Restoration Resource at +15095281166](tel:+15095281166).

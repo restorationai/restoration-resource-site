@@ -74,12 +74,14 @@ const {
 } = Astro.props;
 
 const locationLabel = city && state ? `${city}, ${state}` : (city ?? "");
-const yearsExp = brand.foundedYear ? Math.max(1, new Date().getFullYear() - Number(brand.foundedYear)) : 10;
+// No founding year on file = no years stat (never a made-up "10+ Years";
+// Logan 2026-11-30 asked for the "since 2022" claim to come off).
+const yearsExp = brand.foundedYear ? Math.max(1, new Date().getFullYear() - Number(brand.foundedYear)) : null;
 
 const stats = [
   { value: "24/7", label: "Emergency Response" },
   { value: "60-Min", label: "Average Arrival" },
-  { value: `${yearsExp}+`, label: "Years of Experience" },
+  ...(yearsExp ? [{ value: `${yearsExp}+`, label: "Years of Experience" }] : []),
 ];
 
 const steps: ProcessStep[] = customSteps ?? [
@@ -215,7 +217,7 @@ const displayPhoneRaw = (brand as any).adsTrackingPhoneRaw ?? brand.phoneRaw;
             </a>
 
             <!-- Stats -->
-            <div class="grid grid-cols-3 gap-4 mt-12 max-w-lg">
+            <div class={`grid ${stats.length === 3 ? "grid-cols-3" : "grid-cols-2"} gap-4 mt-12 max-w-lg`}>
               {stats.map((s, i) => (
                 <div class={i < stats.length - 1 ? "border-r border-gray-300 pr-2" : "pr-2"}>
                   <div class="text-3xl md:text-4xl font-black" style={`color:${NAVY}`}>{s.value}</div>

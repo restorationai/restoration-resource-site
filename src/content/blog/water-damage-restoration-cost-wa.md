@@ -87,4 +87,4 @@ Getting a written scope before work begins protects you from surprise costs. [Ca
 
 **About Restoration Resource**
 
-Founded in 2022 and based in Pasco, Washington, the company is licensed (WA contractor license RESTORL764CE) and insured. The team serves Pasco, Kennewick, Richland, West Richland, and surrounding Tri-Cities communities with water damage restoration, mold remediation, fire damage restoration, storm damage restoration, and sewage cleanup, operating a 24/7 emergency line.
+Based in Pasco, Washington, the company is licensed (WA contractor license RESTORL764CE) and insured. The team serves Pasco, Kennewick, Richland, West Richland, and surrounding Tri-Cities communities with water damage restoration, mold remediation, fire damage restoration, storm damage restoration, and sewage cleanup, operating a 24/7 emergency line.

@@ -60,4 +60,4 @@ Water damage rarely waits for a convenient hour, and the gap between calling the
 
 **About Restoration Resource**
 
-Restoration Resource is a licensed company (license RESTORL764CE) based in Pasco, WA, serving the Tri-Cities since 2022. The team handles water damage restoration, water cleanup, sewage cleanup, mold remediation, fire damage restoration, smoke damage restoration, and storm damage restoration across Pasco, Kennewick, Richland, and surrounding communities. This post was written with input from Logan Olsen and the Restoration Resource team.
+Restoration Resource is a licensed company (license RESTORL764CE) based in Pasco, WA, serving the Tri-Cities. The team handles water damage restoration, water cleanup, sewage cleanup, mold remediation, fire damage restoration, smoke damage restoration, and storm damage restoration across Pasco, Kennewick, Richland, and surrounding communities. This post was written with input from Logan Olsen and the Restoration Resource team.

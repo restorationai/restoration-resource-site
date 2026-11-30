@@ -54,6 +54,6 @@ If you're still mid-emergency, stop reading and call the 24/7 line above, or [re
 
 **About Restoration Resource**
 
-The company was founded in 2022, licensed in Washington under license RESTORL764CE, which can be verified through the state's [L&I contractor lookup](https://secure.lni.wa.gov/verify/). Based in Pasco, the team handles water damage restoration, water cleanup, sewage cleanup, mold remediation, fire and smoke damage restoration, and storm damage restoration across Kennewick, Richland, West Richland, and the surrounding Tri-Cities, and is reachable 24/7 for emergency calls.
+The company is licensed in Washington under license RESTORL764CE, which can be verified through the state's [L&I contractor lookup](https://secure.lni.wa.gov/verify/). Based in Pasco, the team handles water damage restoration, water cleanup, sewage cleanup, mold remediation, fire and smoke damage restoration, and storm damage restoration across Kennewick, Richland, West Richland, and the surrounding Tri-Cities, and is reachable 24/7 for emergency calls.
 
 **Need help now?** [Call Restoration Resource at +15095281166](tel:+15095281166).

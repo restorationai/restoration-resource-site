@@ -77,7 +77,7 @@ If you're staring at a wet garage floor or a soaked hallway right now, the order
 
 **About Restoration Resource**
 
-Restoration Resource is a licensed restoration company serving Pasco, Kennewick, Richland and the surrounding Tri-Cities since 2022 (WA license RESTORL764CE). The firm is licensed and insured. Restoration Resource handles water, fire, smoke, storm, sewage and mold damage calls across the region on a 24/7 basis.
+Restoration Resource is a licensed restoration company serving Pasco, Kennewick, Richland and the surrounding Tri-Cities (WA license RESTORL764CE). The firm is licensed and insured. Restoration Resource handles water, fire, smoke, storm, sewage and mold damage calls across the region on a 24/7 basis.
 
 ## Frequently Asked Questions
 

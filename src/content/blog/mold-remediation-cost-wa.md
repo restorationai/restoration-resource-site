@@ -86,6 +86,6 @@ Mold remediation pricing varies more than most restoration work because so much 
 
 **About Restoration Resource**
 
-Restoration Resource has served Pasco, WA and the greater Tri-Cities area since 2022, holding Washington contractor license RESTORL764CE. The team operates on a 24/7 basis with a 5.0 Google rating across 38 reviews. Written with the Restoration Resource team.
+Restoration Resource serves Pasco, WA and the greater Tri-Cities area, holding Washington contractor license RESTORL764CE. The team operates on a 24/7 basis with a 5.0 Google rating across 38 reviews. Written with the Restoration Resource team.
 
 **Need help now?** [Call Restoration Resource at +15095281166](tel:+15095281166).

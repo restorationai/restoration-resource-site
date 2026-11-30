@@ -129,7 +129,7 @@ function localBusiness(ctx: PageSchemaContext) {
       : {}),
     sameAs: brand.sameAsUrls,
     ...credentialSchema(),
-    foundingDate: brand.foundedYear,
+    foundingDate: brand.foundedYear || undefined,
     // AggregateRating — values come straight from the live Google Business Profile,
     // synced into brand.ts by scripts/sync_brand_reviews.py (never hand-edited; we
     // publish REAL ratings only). Emitted ONLY when both gbpRatingValue and
@@ -172,7 +172,7 @@ function organization() {
     logo: { "@type": "ImageObject", url: brand.logoUrl },
     telephone: brand.phoneRaw,
     email: brand.email,
-    foundingDate: brand.foundedYear,
+    foundingDate: brand.foundedYear || undefined,
     sameAs: brand.sameAsUrls,
     ...credentialSchema(),
   };

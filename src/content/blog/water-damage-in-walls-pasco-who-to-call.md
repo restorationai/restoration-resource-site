@@ -62,4 +62,4 @@ If the wall is wet right now, don't wait to see if it dries on its own. [Schedul
 
 **About Restoration Resource**
 
-Restoration Resource has served Pasco, WA since 2022, licensed under RESTORL764CE. Their technicians handle water damage restoration, water cleanup, mold remediation, sewage cleanup, fire and smoke damage restoration, and storm damage restoration across the Tri-Cities, with 24/7 phone coverage for active leaks.
+Restoration Resource serves Pasco, WA, licensed under RESTORL764CE. Their technicians handle water damage restoration, water cleanup, mold remediation, sewage cleanup, fire and smoke damage restoration, and storm damage restoration across the Tri-Cities, with 24/7 phone coverage for active leaks.

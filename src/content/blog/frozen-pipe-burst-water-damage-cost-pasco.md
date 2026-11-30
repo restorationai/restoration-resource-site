@@ -84,4 +84,4 @@ If a frozen pipe just burst, the fastest way to get an accurate number is a dire
 
 **About Restoration Resource**
 
-This guide was prepared by Logan Olsen and the team at Restoration Resource (license RESTORL764CE) serving Pasco, WA and the greater Tri-Cities since 2022. The company handles water damage restoration, water cleanup, fire and smoke damage restoration, mold remediation, sewage cleanup, and storm damage restoration across the region.
+This guide was prepared by Logan Olsen and the team at Restoration Resource (license RESTORL764CE) serving Pasco, WA and the greater Tri-Cities. The company handles water damage restoration, water cleanup, fire and smoke damage restoration, mold remediation, sewage cleanup, and storm damage restoration across the region.

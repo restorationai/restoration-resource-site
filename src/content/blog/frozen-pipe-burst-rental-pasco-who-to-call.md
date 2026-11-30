@@ -58,4 +58,4 @@ If you're the tenant and the landlord is slow to respond while water keeps sprea
 
 **About the crew**
 
-Restoration Resource is based in Pasco, WA, operating since 2022 under Washington contractor license RESTORL764CE. The crew answers calls 24/7 across Pasco, Kennewick, Richland, and the surrounding Tri-Cities area. Their work is reviewed at a 5.0 average across 47 Google reviews.
+Restoration Resource is based in Pasco, WA, operating under Washington contractor license RESTORL764CE. The crew answers calls 24/7 across Pasco, Kennewick, Richland, and the surrounding Tri-Cities area. Their work is reviewed at a 5.0 average across 47 Google reviews.

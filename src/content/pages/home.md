@@ -25,7 +25,7 @@ Water pooling under the baseboards, smoke clinging to drywall after a kitchen fi
 
 ## Why homeowners and property managers call us
 
-Restoration Resource follows industry standards for water restoration, structural drying, mold remediation, and fire and smoke restoration. That matters when you're trying to figure out whether a company actually knows how water moves through a wall cavity or is just running a wet vac and hoping. We're licensed in Washington (#RESTORL764CE) and bill most major insurance carriers directly, so you're not stuck fronting the full cost while a claim works its way through adjustment. We've been doing this work in Pasco since 2022, and we answer calls 24/7, because water and fire don't wait for business hours.
+Restoration Resource follows industry standards for water restoration, structural drying, mold remediation, and fire and smoke restoration. That matters when you're trying to figure out whether a company actually knows how water moves through a wall cavity or is just running a wet vac and hoping. We're licensed in Washington (#RESTORL764CE) and bill most major insurance carriers directly, so you're not stuck fronting the full cost while a claim works its way through adjustment. We answer calls 24/7, because water and fire don't wait for business hours.
 
 We also document everything as we go, photos, moisture readings, affected square footage, so you and your adjuster have a clear record of what happened and what it took to fix it. That paperwork trail tends to make claims move faster, not slower.
 
