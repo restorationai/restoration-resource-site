@@ -73,7 +73,7 @@ export const brand = {
   imagesBase: "https://images.restorationresource365.com",
   googleMapsApiKey: "",
   // Analytics — set post-scaffold (scripts/analytics_set.py / create_ga4.py); no-op if empty
-  ga4MeasurementId: "",
+  ga4MeasurementId: "G-YEBFT8B01W",
   clarityProjectId: "zmcj8ozvfq",
   logoUrl: "/images/logo.png",
   licenseNumbers: ["RESTORL764CE"] as string[],
