@@ -59,6 +59,10 @@
   "modified": "2026-10-05",
   "published": "2026-09-15"
  },
+ "/blog/fire-damage-restoration-cost-pasco/": {
+  "modified": "2026-12-26",
+  "published": "2026-12-26"
+ },
  "/blog/fire-damage-restoration-process/": {
   "modified": "2026-10-05",
   "published": "2026-09-26"
@@ -440,7 +444,7 @@
   "published": "2026-10-02"
  },
  "/services/basement-flooding-cleanup/": {
-  "modified": "2026-12-14",
+  "modified": "2026-12-25",
   "published": "2026-10-02"
  },
  "/services/burst-pipe-repair/": {
@@ -484,7 +488,7 @@
   "published": "2026-10-02"
  },
  "/services/mold-remediation/": {
-  "modified": "2026-12-06",
+  "modified": "2026-12-25",
   "published": "2026-10-02"
  },
  "/services/reconstruction/": {
@@ -496,11 +500,11 @@
   "published": "2026-10-02"
  },
  "/services/smoke-damage-restoration/": {
-  "modified": "2026-12-14",
+  "modified": "2026-12-25",
   "published": "2026-10-02"
  },
  "/services/storm-damage-restoration/": {
-  "modified": "2026-12-14",
+  "modified": "2026-12-25",
   "published": "2026-10-02"
  },
  "/services/water-cleanup/": {
@@ -508,7 +512,7 @@
   "published": "2026-10-02"
  },
  "/services/water-damage-restoration/": {
-  "modified": "2026-12-08",
+  "modified": "2026-12-25",
   "published": "2026-10-02"
  },
  "/services/water-heater-flood-cleanup/": {
@@ -516,7 +520,7 @@
   "published": "2026-10-02"
  },
  "/services/water-leak-detection/": {
-  "modified": "2026-12-06",
+  "modified": "2026-12-25",
   "published": "2026-10-02"
  },
  "/terms/": {

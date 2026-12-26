@@ -1,5 +1,6 @@
 {
   "basement-flooding-cleanup": [
+    "Basement Dehumidification",
     "Basement Flood Cleanup",
     "Flooded Basement Cleanup"
   ],
@@ -19,6 +20,7 @@
     "Large Loss Restoration"
   ],
   "mold-remediation": [
+    "HEPA Vacuuming",
     "Water Damage Mold Removal"
   ],
   "sewage-cleanup": [
@@ -28,6 +30,7 @@
     "Water Damage Sewage Cleanup"
   ],
   "smoke-damage-restoration": [
+    "Odor Removal",
     "Smoke Odor Removal",
     "Soot Removal"
   ],
@@ -35,9 +38,11 @@
     "Emergency Board Up",
     "Emergency Tarping",
     "Storm & Wind Damage Restoration",
-    "Wind Damage Repair"
+    "Wind Damage Repair",
+    "Window Board Up"
   ],
   "water-damage-restoration": [
+    "Dehumidification",
     "Water Damage Cleanup Repair",
     "Water Mitigation",
     "Wet Carpet Drying"
@@ -45,5 +50,8 @@
   "water-heater-flood-cleanup": [
     "Appliance Leak Cleanup",
     "Flood Cleanup"
+  ],
+  "water-leak-detection": [
+    "Leak Detection"
   ]
 }
