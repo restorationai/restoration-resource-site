@@ -19,7 +19,7 @@ Water pooling under the baseboards, smoke clinging to drywall after a kitchen fi
 
 ## Services we handle
 
-- **Water damage restoration and structural drying**: We extract standing water, pull moisture out of flooring, drywall, and framing with commercial dehumidifiers, and monitor drying progress until materials read dry, not just look dry.
+- **[Water damage restoration](/services/water-damage-restoration/) and structural drying**: We extract standing water, pull moisture out of flooring, drywall, and framing with commercial dehumidifiers, and monitor drying progress until materials read dry, not just look dry.
 - **Fire and smoke damage restoration**: Soot and smoke odor work their way into porous materials fast, so we assess what can be cleaned and restored versus what needs to come out, then handle the cleanup in a sequence that limits further damage.
 - **Mold remediation**: Once moisture sits long enough, mold colonizes studs and subfloor out of sight. We contain the affected area, remove compromised material, and address the moisture source so it doesn't come back.
 
